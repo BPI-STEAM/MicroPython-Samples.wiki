@@ -1,1 +1,1 @@
-Welcome to the BPI-BIT-MpyDevelop wiki!
+Welcome to the BpiBitPython wiki!
