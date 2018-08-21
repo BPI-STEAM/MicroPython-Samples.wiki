@@ -1,1 +1,1 @@
-[Installation]() - [Cheat Sheet]() - [FAQ]() - [API Reference]()
+[硬件手册]() - [工具手册]() - [函数手册]() - [Python在线]() - [问与答]()
