@@ -1,26 +1,57 @@
-## Getting Started
+## 如何开始？
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [使用 BPI:bit 板子]()
+    * [支持的外设接口一览]()
+* [使用 Python3 开发]()
+    * [支持的开发功能一览]()
+* [初期的准备工作]()
 
-## Migration Guide
+## 如何烧写？
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [什么是烧写？]()
+* [烧写前的准备]()
+* [使用 windows 系统（推荐）]()
+    * [如何确认板子成功连接？]()
+    * [如何使用烧写工具？]()
+    * [如何使用烧写工具？]()
+* [使用 linux 系统 通过 Python 烧写]()
+    * [如何确认板子成功连接？]()
+    * [如何确认板子成功连接？]()
+    * [如何确认板子成功连接？]()
+* [烧写过程中从常见问题集锦]()
+    * [板子无法启动？]()
+    * [板子运行异常？不知所措？]()
 
-## Communication
+## 如何编程？
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [什么是编程？]()
+* [编程前的准备]()
+    * [有线编程]()
+    * [无线编程]()
 
-## Information
+* [使用 windows 系统]()
+    * [安装编程开发工具]()
+    * [尝试写下 hello world ]()
+    * [尝试点亮 Led 灯 ]()
+* [使用 linux 系统]()
+    * [安装编程开发工具]()
+    * [尝试写下 hello world ]()
+    * [尝试点亮 Led 灯 ]()
+* [使用 android 系统]()
+    * [安装编程开发工具]()
+    * [尝试写下 hello world ]()
+    * [尝试点亮 Led 灯 ]()
+* [使用 mac 系统]()
+    * [安装编程开发工具]()
+    * [尝试写下 hello world ]()
+    * [尝试点亮 Led 灯 ]()
+* [编程案例]()
+    * [支持的开发功能一览]()
+      * [支持的开发功能一览]()
+    * [支持的开发功能一览]()
+    * [支持的开发功能一览]()
+    * [支持的开发功能一览]()
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+## 存在疑惑？
 
-链接：https://juejin.im/post/5a3216c8f265da43333e6b54
-来源：掘金
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
+* [FAQ]()
