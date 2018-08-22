@@ -22,7 +22,7 @@
 
 1. 下载 开发套件
 
-&emsp;&emsp;点击下载基础开发套件[BPI-Bit-Python](https://codeload.github.com/junhuanchen/BPI-Bit-Python/zip/master)
+&emsp;&emsp;点击下载基础开发套件 [BPI-Bit-Python](https://codeload.github.com/junhuanchen/BPI-Bit-Python/zip/master)
 
 2. 准备 无线路由
 
@@ -46,4 +46,4 @@
 
 &emsp;&emsp;通过 网络 上传 Python 代码 运行程序，到此查看 [如何使用 VS Code 无线编程（图文）]()。
 
-以上为推荐的入门流程，如果你有更好的建议可以进一步到 issue 中提出。
+以上为推荐的入门流程，如果有更好的建议可以进一步到 issue 中提出。
