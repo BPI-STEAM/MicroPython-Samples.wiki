@@ -1,6 +1,6 @@
 ## 如何开始？
 
-* [认识 BPI:bit 板子](https://github.com/junhuanchen/BPI-Bit-Python/wiki/#认识 BPI:bit 板子)
+* [认识 BPI:bit 板子](https://github.com/junhuanchen/BPI-Bit-Python/wiki/#认识-BPI:bit-板子)
     * [支持的外设接口一览](https://github.com/junhuanchen/BPI-Bit-Python/wiki/#支持的外设接口一览)
 * [使用 Python3 开发](https://github.com/junhuanchen/BPI-Bit-Python/wiki/GetStarted)
     * [支持的应用功能一览]()
