@@ -14,7 +14,7 @@
 * [如何使用烧写工具？](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#如何使用烧写工具？)
     * [使用 windows 系统](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#使用-windows-系统)
     * [使用 linux 系统](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#使用-linux-系统)
-* [烧写过程中从常见问题集锦](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#疑难解答)
+* [烧写过程中常见问题集锦](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#疑难解答)
     * [烧写固件失败？](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#烧写固件失败，烧写程序闪退，或结果出现-红色警告-。)
     * [烧写成功，无法启动？](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#烧写成功？但是没有工作？)
 
@@ -41,7 +41,7 @@
     * [尝试输出 hello world ]()
     * [尝试点亮 Led 灯 ]()
 
-## 如何编程？
+## 如何进阶？
 
 * [编程案例]()
     * [模块]()
