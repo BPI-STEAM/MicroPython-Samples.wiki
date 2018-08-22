@@ -1,3 +1,21 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # **BpiBit MicroPython**
 
 ## **使用说明书**
@@ -8,7 +26,7 @@
 
 &emsp;&emsp;基于标准 MicroPython 官方环境适配，无需重新烧写固件，即可在 BpiBit 编写 Python 代码直接控制硬件外设，快速的验证与实现你所期望的功能。
 
-&emsp;&emsp;与官方不同的是，本固件移除了串口 Python 命令行（Shell）交互，取而代之的是通过 WebDAV 的方式访问或开发 Python代码，并在本目录下提供如下列表功能，此外还提供软固件扩充功能，以支持浏览器网页端在线编程。
+&emsp;&emsp;本固件同官方保持一致，额外支持了SmartConfig一键配网 和 通过 WebDAV 的方式访问或开发 Python代码，并在本目录下提供如下列表功能，此外还提供软固件扩充功能，以支持浏览器网页端在线编程。
 
 - [烧写与修复工具](https://github.com/junhuanchen/BPI-BIT-MpyDevelop/tree/master/HowToFlash)
 
@@ -26,7 +44,7 @@
 
 ##### 烧写固件教程
 
-&emsp;&emsp;请到此处[烧写固件教程](https://github.com/junhuanchen/BPI-BIT-MpyDevelop/tree/master/HowToFlash)学习与尝试对应平台的烧写方式，千万别迷路了，要记得回来喔。
+&emsp;&emsp;请到此处 [烧写固件教程](https://github.com/junhuanchen/BPI-BIT-MpyDevelop/tree/master/HowToFlash) 学习与尝试对应平台的烧写方式。
 
 #### 2. 学会打印调试信息吧
 

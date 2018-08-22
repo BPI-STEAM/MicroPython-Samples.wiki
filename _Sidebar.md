@@ -1,8 +1,8 @@
 ## 如何开始？
 
-* [使用 BPI:bit 板子]()
-    * [支持的外设接口一览]()
-* [使用 Python3 开发]()
+* [认识 BPI:bit 板子](https://github.com/junhuanchen/BPI-bit-Python/tree/master/Homo#BPI:bit)
+    * [支持的外设接口一览](https://github.com/junhuanchen/BPI-bit-Python/tree/master/Homo#接口图)
+* [使用 Python3 开发](https://github.com/junhuanchen/BPI-bit-Python/tree/master/GetStarted#BPI:bit)
     * [支持的开发功能一览]()
 * [初期的准备工作]()
 
