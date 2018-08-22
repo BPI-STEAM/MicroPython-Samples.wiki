@@ -1,6 +1,6 @@
 ![logo](Home/logo.jpg)
 
-# BPI:bit
+# 认识 BPI:bit 板子
 
 ![BPI:bit](https://forum.banana-pi.org.cn/uploads/default/original/2X/7/701a545ab3d423851845b746f7cc4c588c36a561.JPG)
 
@@ -61,6 +61,6 @@ LED序号排布方式如下(5*5)：
   <tr>  <td>24</td>  <td>19</td>  <td>14</td>  <td>9</td>  <td>4</td>  </tr>
 </table>
 
-## 接口图
+## 支持的外设接口一览
 
 ![Interface zh_CN](Home/Interface_zh_CN.JPG)
