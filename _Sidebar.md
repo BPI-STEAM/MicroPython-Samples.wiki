@@ -1,55 +1,161 @@
-## 如何开始？
+## 0. 认识 BPI:bit 
 
-* [认识 BPI:bit 板子](https://github.com/junhuanchen/BPI-Bit-Python/wiki/#认识-BPI:bit-板子)
-    * [支持的外设接口一览](https://github.com/junhuanchen/BPI-Bit-Python/wiki/#支持的外设接口一览)
-* [使用 Python3 开发](https://github.com/junhuanchen/BPI-Bit-Python/wiki/GetStarted)
-    * [支持的应用功能一览](https://github.com/junhuanchen/BPI-Bit-Python/wiki/GetStarted#支持的应用功能一览)
-* [初期的准备工作](https://github.com/junhuanchen/BPI-Bit-Python/wiki/GetStarted#初期的准备工作)
 
-## 如何烧写？
 
-* [什么是烧写？](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#什么是烧写？)
-* [烧写前的准备](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#烧写前的准备)
-* [如何确认板子成功连接？](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#板子连接成功如图)
-* [如何使用烧写工具？](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#如何使用烧写工具？)
-    * [使用 windows 系统](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#使用-windows-系统)
-    * [使用 linux 系统](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#使用-linux-系统)
-* [烧写过程中常见问题集锦](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#疑难解答)
-    * [烧写固件失败？](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#烧写固件失败，烧写程序闪退，或结果出现-红色警告-。)
-    * [烧写成功，无法启动？](https://github.com/junhuanchen/BPI-Bit-Python/wiki/HowToFlash#烧写成功？但是没有工作？)
+#### 1. 外设一览
 
-## 如何编程？
 
-* [什么是编程？]()
-* [编程前的准备]()
-* [使用 windows 系统]()
-    * [安装编程开发工具]()
-        * [有线编程]()
-        * [无线编程]()
-    * [尝试输出 hello world ]()
-    * [尝试点亮 Led 灯 ]()
-* [使用 linux 系统]()
-    * [安装编程开发工具]()
-        * [有线编程]()
-        * [无线编程]()
-    * [尝试输出 hello world ]()
-    * [尝试点亮 Led 灯 ]()
-* [使用 android 系统]()
-    * [安装编程开发工具]()
-        * [有线编程]()
-        * [无线编程]()
-    * [尝试输出 hello world ]()
-    * [尝试点亮 Led 灯 ]()
 
-## 如何进阶？
+#### 2. 引脚定义
 
-* [编程案例]()
-    * [模块]()
-      * [案例]()
-    * [模块]()
-    * [模块]()
-    * [模块]()
 
-## 存在疑惑？
 
-* [问与答]()
+#### 3. LED阵列编号
+
+
+
+## 1. 有线连接板子
+
+
+
+#### 1. 连接板子
+
+
+
+#### 2. 查看驱动
+
+
+
+#### 3. 安装驱动
+
+
+
+#### 4. 确认串口
+
+
+
+## 2. 获取开发套件
+
+
+
+#### 1. 获取 开发套件
+
+
+
+#### 2. 尝试 烧写板子
+
+
+
+##### 1. 擦除板子固件
+
+
+
+##### 2. 更新板子固件
+
+
+
+## 3. Hello, World!  
+
+
+
+#### 1. 使用 MpfShell 编程
+
+
+
+##### 1. 通过 repl 运行程序
+
+
+
+##### 2. 通过 main.py 运行程序
+
+
+
+#### 2. 使用 uPyCraft 编程
+
+
+
+##### 1. 通过 repl 运行程序
+
+
+
+##### 2. 通过 main.py 运行程序
+
+
+
+#### 3. 使用 PyCharm 编程
+
+
+
+#### 4. 详解开发环境和工具
+
+
+
+##### 1. 什么是 repl？
+
+
+
+##### 2. 如何选择开发工具？
+
+
+
+## 4. 控制硬件外设
+
+
+
+#### 1. 点亮 LED 灯
+
+
+
+#### 2. 控制全彩LED阵列螺旋闪烁
+
+
+
+## 5. 实现基础算法
+
+
+
+#### 1. [输入年份判断闰年](http://www.runoob.com/python3/python3-leap-year.html)
+
+#### 2. [生成斐波那契数列](http://www.runoob.com/python3/python3-fibonacci-sequence.html)
+
+
+
+## 6. 启动无线模式
+
+
+
+#### 1. 连接 WIFI 热点
+
+#### 2. 无线使用REPL
+
+#### 3. 无线使用WebDAV
+
+#### 4. 无线编程环境
+
+
+
+## 7. 学习网络爬虫
+
+
+
+#### 1. 爬取城市天气数据
+
+
+
+## 7. 软硬结合应用
+
+
+
+#### 1. 自定义点数的骰子
+
+
+
+## 8. 专业学习之路
+
+
+
+#### 1. 软件学习教程
+
+
+
+#### 1. 硬件学习教程
