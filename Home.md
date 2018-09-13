@@ -1,10 +1,10 @@
 ![logo](.\Image\logo.jpg)
 
-#BPI:bit 轻松上手教程
+# BPI:bit 轻松上手教程
 
 [TOC]
 
-##0. 认识 BPI:bit 
+## 0. 认识 BPI:bit 
 
 本产品采用 ESP-WROOM-32 作为核心进行设计，支持蓝牙、BLE等多种通信方式。BPI:bit将兼容Micro:bit。
 
