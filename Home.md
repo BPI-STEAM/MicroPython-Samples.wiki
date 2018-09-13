@@ -1,4 +1,4 @@
-![logo](Image\logo.jpg)
+![logo](./Image/logo.jpg)
 
 # BPI:bit 轻松上手教程
 
@@ -17,7 +17,7 @@
 
 #### 1. 外设一览
 
-![Interface](Image\Interface.JPG)
+![Interface](./Image/Interface.JPG)
 
 #### 2. 引脚定义
 
@@ -135,7 +135,7 @@ LED序号排布方式如下( 5 * 5)：
 
 #### 2. 尝试 烧写板子
 
-![烧写工具](Image\烧写工具.png)
+![烧写工具](./Image/烧写工具.png)
 
 ##### 1. 擦除板子固件
 
@@ -148,7 +148,7 @@ LED序号排布方式如下( 5 * 5)：
 
 - 以 Windows 为例，双击运行 **AutoErase.exe**，它会识别最新插入的板子的串口，并自动擦除该板子。
 
-- ![擦除成功](Image\擦除成功.png)
+- ![擦除成功](./Image/擦除成功.png)
 
 - 以上即为成功擦除，如果失败请重试，仍然失败，请检查或设备的串口。
 
@@ -162,7 +162,7 @@ LED序号排布方式如下( 5 * 5)：
 
 - 以 Windows 为例，双击运行 **AutoFlash.exe**，它会识别最新插入的板子的串口，并自动将同一目录下的 **Firmware.bin** 固件文件烧写到板子当中。
 
-- ![烧写成功](Image\烧写成功.png)
+- ![烧写成功](./Image/烧写成功.png)
 
 - 以上即为成功烧写，如果失败请重试，仍然失败，请检查或设备的串口。
 
@@ -181,11 +181,11 @@ LED序号排布方式如下( 5 * 5)：
 
 ##### 1. 通过 repl 运行程序
 
-- ![编程工具](Image\编程工具.png)
+- ![编程工具](./Image/编程工具.png)
 
 - （以 Windows 为例）双击运行 **Windows-Mpfshell.exe**。
 
-- ![mpfshell0](Image\mpfshell0.png)
+- ![mpfshell0](./Image/mpfshell0.png)
 
 - | 依次出现的颜色 | 解释其说明                                                   |
   | -------------- | ------------------------------------------------------------ |
@@ -195,17 +195,17 @@ LED序号排布方式如下( 5 * 5)：
 
 - 尝试连接设备，输入 `open com5`（可以简写为 `o com5`），如果没有反应，使用`CTRL + C`或右上角点红叉。
 
-- ![mpfshell1](Image\mpfshell1.png)
+- ![mpfshell1](./Image/mpfshell1.png)
 
 - 提示：首次启动板子，第一次会连接失败，根据提示 `try again` 重试即可，因此要注意红色的提示信息。
 
-- ![mpfshell2](Image\mpfshell2.png)
+- ![mpfshell2](./Image/mpfshell2.png)
 
 - 当显示 `Connected to esp32` 时，就可以确认板子已成功连接。
 
 - 此时再次输入 `repl`，进入基础编程环境，并写下你的第一段程序，例如：`print('Hello, World!')`。
 
-- ![mpfshell3](Image\mpfshell3.png)
+- ![mpfshell3](./Image/mpfshell3.png)
 
 - 回显 `Hello, World!`，即说明你成功的运行了你的第一段程序，你也可以继续输入代码来测试。
 
@@ -239,17 +239,17 @@ LED序号排布方式如下( 5 * 5)：
 
 - [点此获取](https://github.com/DFRobot/uPyCraft/blob/master/uPyCraft_V0.30.exe) uPyCraft3.0开发工具，可以到[uPyCraft](https://github.com/DFRobot/uPyCraft)获取其他版本，启动软件的提示选 **是** 或 **否** 都无影响。
 
-- ![upycraft0](Image\upycraft0.png)
+- ![upycraft0](./Image/upycraft0.png)
 
 - 工具栏依次为 新建、打开、保存、运行、停止、连接、撤销、重做、语法检查、清理。
 
-- 我们点击 **连接**![upycraft1](Image\upycraft1.png) ，可以看到，底下框出现 `>>>` 输入提示，这表示连接成功。
+- 我们点击 **连接**![upycraft1](./Image/upycraft1.png) ，可以看到，底下框出现 `>>>` 输入提示，这表示连接成功。
 
-- ![upycraft2](Image\upycraft2.png)
+- ![upycraft2](./Image/upycraft2.png)
 
 - 在 `>>>` 中写下你的第一段程序，例如：`print('Hello, World!')`。
 
-- ![upycraft3](Image\upycraft3.png)
+- ![upycraft3](./Image/upycraft3.png)
 
 - 回显 `Hello, World!`，即说明你成功的运行了你的第一段程序，你也可以继续输入代码来测试。
 
@@ -264,15 +264,15 @@ LED序号排布方式如下( 5 * 5)：
 
 - 使用 `uPyCraft` 执行该文件，将文件放到与 `uPyCraft` 同一目录下。
 
-- ![upycraft4](Image\upycraft4.png)
+- ![upycraft4](./Image/upycraft4.png)
 
-- 然后回到 `uPyCraft` 工具中，点击工具栏左数第二项 **打开** ![图标打开](Image\图标打开.png)，选择你的代码文件，点击打开。
+- 然后回到 `uPyCraft` 工具中，点击工具栏左数第二项 **打开** ![图标打开](./Image/图标打开.png)，选择你的代码文件，点击打开。
 
-- ![upycraft5](Image\upycraft5.png)
+- ![upycraft5](./Image/upycraft5.png)
 
-- 软件将会载入该文件到编辑器中，点击工具栏左数第四项 **运行**![图标运行](Image\图标运行.png) 即可。
+- 软件将会载入该文件到编辑器中，点击工具栏左数第四项 **运行**![图标运行](./Image/图标运行.png) 即可。
 
-- ![upycraft6](Image\upycraft6.png)、
+- ![upycraft6](./Image/upycraft6.png)、
 
 - 可以看到 `>>>`之上回显了 hello world!，说明已经成功的运行了 main.py ，注意 **运行** 前需要先 **连接** 板子。
 
@@ -330,7 +330,7 @@ REPL的常用命令：
 
 如此便开始准备我们的硬件了，我使用的是一个无比古老的初代 1.0 版本。它足够满足本章的要求，并且对于后续的板子来说，操作都是通用的。因此我们讲究循序渐进，先是一盏灯，再是一排灯。
 
-![mpfshell8](Image\mpfshell8.png)
+![mpfshell8](./Image/mpfshell8.png)
 
 
 
@@ -340,7 +340,7 @@ REPL的常用命令：
 
    - 进入 repl 模式
 
-   - ![mpfshell6](Image\mpfshell6.png)
+   - ![mpfshell6](./Image/mpfshell6.png)
 
    - 输入（选取文本复制后，在黑框里右键粘贴）
 
@@ -354,11 +354,11 @@ REPL的常用命令：
      Pin(18, Pin.OUT).value(1)
      ```
 
-   - ![mpfshell7](Image\mpfshell7.png)
+   - ![mpfshell7](./Image/mpfshell7.png)
 
    - 确定即可看到面板上的灯有一盏亮起
 
-   - ![mpfshell9](Image\mpfshell9.png)
+   - ![mpfshell9](./Image/mpfshell9.png)
 
    - 为了进一步确认它是我们控制的灯
 
@@ -368,11 +368,11 @@ REPL的常用命令：
      Pin(18, Pin.OUT).value(0)
      ```
 
-   - ![mpfshell10](Image\mpfshell10.png)
+   - ![mpfshell10](./Image/mpfshell10.png)
 
    - 这时就可以看到它灭了
 
-   - ![mpfshell11](Image\mpfshell11.png)
+   - ![mpfshell11](./Image/mpfshell11.png)
 
 2. 使用 mian.py
 
@@ -390,7 +390,7 @@ REPL的常用命令：
      led.value(0) # turn off
      ```
 
-     ![mpfshell12](Image\mpfshell12.png)
+     ![mpfshell12](./Image/mpfshell12.png)
 
    - 若是觉得效果不明显，可以写成死循环来查看效果，注意使用` Ctrl + C `停下来，否则无法继续操作。
 
@@ -409,7 +409,7 @@ REPL的常用命令：
          time.sleep(1) # sleep 1s
      ```
 
-   - ![mpfshell13](Image\mpfshell13.png)
+   - ![mpfshell13](./Image/mpfshell13.png)
 
 
 #### 2. 控制全彩LED阵列螺旋闪烁
@@ -432,11 +432,11 @@ REPL的常用命令：
 
    - 使用 `runfile main.py` 或 `uPyCraft`点击运行执行均可。
 
-   - ![mpfshell14](Image\mpfshell14.png)
+   - ![mpfshell14](./Image/mpfshell14.png)
 
 2. 标题效果的代码实现在`HowToCode\08.App\SpiralLed.py`，调用试试看效果吧。
 
-   - ![mpfshell15](Image\mpfshell15.png)
+   - ![mpfshell15](./Image/mpfshell15.png)
 
 
 ## 5. 实现基础算法
@@ -496,7 +496,7 @@ REPL的常用命令：
 
 - 先使用`runfile main.py` 将其运行到解释器中，再到 `repl` 中调用 `printfablist(int(input('please input a number:')))`。
 
-- ![mpfshell16](Image\mpfshell16.png)
+- ![mpfshell16](./Image/mpfshell16.png)
 
   - 可以自己试着运算 第一项 和 第二项 的关系。
 
@@ -540,7 +540,7 @@ REPL的常用命令：
 
 - 以`Android-SmartConfig.apk`为例，先将手机连入WIFI，然后再将让板子也连入同一个WIFI，再到软件中输入所连WIFI的密码，这将告知板子，如何连接到该WIFI。
 
-- ![wifi10](Image\wifi10.png)
+- ![wifi10](./Image/wifi10.png)
 
 - 点击唯一的按钮启动配网，可以看到` repl `有对应信息输出，同时板子的 LED 灯也会跟着变化。
 
@@ -577,23 +577,23 @@ REPL的常用命令：
 
   - 连接远端无响应，提示`WebREPL Remote IP Does not respond`，分析的情况是一种可能是与板子不同属一个网络，另一种可能是各种软件或硬件防火墙挡住了。
   - 连接密码错误，提示`WebREPL Password Error`，重新输入密码即可，也许你连到别人的板子去了呢。
-  - 出现问题时的操作，假设连不上，先用有线进去按Ctrl + D软复位核对连接，接着退出来换成无线连接。![wwifi12](Image\wifi12.png)
+  - 出现问题时的操作，假设连不上，先用有线进去按Ctrl + D软复位核对连接，接着退出来换成无线连接。![wwifi12](./Image/wifi12.png)
 
 
 #### 3. 无线使用WebDAV
 
 - 在此之前我们需要先启动WebDAV服务，确认返回 True 即可，如果出现问题可以复位重试。
-- ![webdav02](Image\webdav02.png)
+- ![webdav02](./Image/webdav02.png)
 - 接着使用一些 WebDAV 工具来访问到板子的空间当中，这里使用`CarotDAV`来测试` Webdav `是否正常工作。
-- ![webdav03](Image\webdav03.png)
+- ![webdav03](./Image/webdav03.png)
 - 点击 `File` -> `New Connection` -> `WebDAV`。 
-- ![webdav04](Image\webdav04.png)
+- ![webdav04](./Image/webdav04.png)
 - 此前已知我手上的板子 IP 是`192.168.2.116`，而你要在此填入你的板子IP，不是我的。
-- ![webdav05](Image\webdav05.png)
+- ![webdav05](./Image/webdav05.png)
 - 然后勾选一个选项，这个可以减少不必要的提示信息，当然你也可以不管。
-- ![webdav06](Image\webdav06.png)
+- ![webdav06](./Image/webdav06.png)
 - 最后你会看到你的板子的文件信息，并且可以将它当作一个网盘来操作。
-- ![webdav07](Image\webdav07.png)
+- ![webdav07](./Image/webdav07.png)
 - 关于 WebDAV 访问有很多更轻松、更好玩的的方式，在此就不展开了，想知道更多可以关注我的 GIT  。
   - 使用 `Rclone` 实现的板子的磁盘映射，可以把板子当做一个磁盘来操作。
   - 通过 `WebDav` 实现的在线网页代码编辑器，在网页上随时开始你的编程。
