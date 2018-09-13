@@ -21,35 +21,35 @@
 
 #### 2. 引脚定义
 
-<table>
-  <tr><td>Pin Name</td><td>Analog Function1</td><td>Analog Function2</td><td>Function1</td><td>Function2</td><td>Power</td></tr>
-  <tr><td>P3</td><td>ADC2_CH4</td><td></td><td>GPIO13</td><td></td><td></td></tr>
-  <tr><td>P0</td><td>ADC2_CH8</td><td>DAC_1</td><td>GPIO25</td><td></td><td></td></tr>
-  <tr><td>P4</td><td>ADC2_CH3</td><td></td><td>GPIO16</td><td></td><td></td></tr>
-  <tr><td>P5</td><td>ADC1_CH7</td><td></td><td>GPIO35</td><td></td><td></td></tr>
-  <tr><td>P6</td><td>ADC2_CH5</td><td></td><td>GPIO12</td><td></td><td></td></tr>
-  <tr><td>P7</td><td>ADC2_CH6</td><td></td><td>GPIO14</td><td></td><td></td></tr>
-  <tr><td>P1</td><td>ADC1_CH4</td><td></td><td>GPIO32</td><td></td><td></td></tr>
-  <tr><td>P8</td><td></td><td></td><td>GPIO16</td><td></td><td></td></tr>
-  <tr><td>P9</td><td></td><td></td><td>GPIO17</td><td></td><td></td></tr>
-  <tr><td>P10</td><td>ADC2_CH9</td><td>DAC_2</td><td>GPIO26</td><td></td><td></td></tr>
-  <tr><td>P11</td><td>ADC2_CH7</td><td></td><td>GPIO27</td><td></td><td></td></tr>
-  <tr><td>P12</td><td>ADC2_CH2</td><td></td><td>GPIO02</td><td></td><td></td></tr>
-  <tr><td>P2</td><td>ADC1_CH5</td><td></td><td>GPIO33</td><td></td><td></td></tr>
-  <tr><td>P13</td><td></td><td></td><td>GPIO18</td><td>SPI_SCK</td><td></td></tr>
-  <tr><td>P14</td><td></td><td></td><td>GPIO19</td><td>SPI_MISO</td><td></td></tr>
-  <tr><td>P15</td><td></td><td></td><td>GPIO23</td><td>SPI_MOSI</td><td></td></tr>
-  <tr><td>P16</td><td></td><td></td><td>GPIO05</td><td>SPI_SS</td><td></td></tr>
-  <tr><td>3V3</td><td></td><td></td><td></td><td></td><td>POWER:3V3</td></tr>
-  <tr><td>3V3</td><td></td><td></td><td></td><td></td><td>POWER:3V3</td></tr>
-  <tr><td>3V3</td><td></td><td></td><td></td><td></td><td>POWER:3V3</td></tr>
-  <tr><td>P19</td><td></td><td></td><td>GPIO22</td><td>I2C_SCL</td><td></td></tr>
-  <tr><td>P20</td><td></td><td></td><td>GPIO21</td><td>I2C_SDA</td><td></td></tr>
-  <tr><td>GND</td><td></td><td></td><td></td><td></td><td>GROUND</td></tr>
-  <tr><td>GND</td><td></td><td></td><td></td><td></td><td>GROUND</td></tr>
-  <tr><td>GND</td><td></td><td></td><td></td><td></td><td>GROUND</td></tr>
-</table>
 
+
+| Pin Name | Analog Function1 | Analog Function2 | Function1 | Function2 | Power     |
+| -------- | ---------------- | ---------------- | --------- | --------- | --------- |
+| P3       | ADC2\_CH4        |                  | GPIO13    |           |           |
+| P0       | ADC2\_CH8        | DAC\_1           | GPIO25    |           |           |
+| P4       | ADC2\_CH3        |                  | GPIO16    |           |           |
+| P5       | ADC1\_CH7        |                  | GPIO35    |           |           |
+| P6       | ADC2\_CH5        |                  | GPIO12    |           |           |
+| P7       | ADC2\_CH6        |                  | GPIO14    |           |           |
+| P1       | ADC1\_CH4        |                  | GPIO32    |           |           |
+| P8       |                  |                  | GPIO16    |           |           |
+| P9       |                  |                  | GPIO17    |           |           |
+| P10      | ADC2\_CH9        | DAC\_2           | GPIO26    |           |           |
+| P11      | ADC2\_CH7        |                  | GPIO27    |           |           |
+| P12      | ADC2\_CH2        |                  | GPIO02    |           |           |
+| P2       | ADC1\_CH5        |                  | GPIO33    |           |           |
+| P13      |                  |                  | GPIO18    | SPI\_SCK  |           |
+| P14      |                  |                  | GPIO19    | SPI\_MISO |           |
+| P15      |                  |                  | GPIO23    | SPI\_MOSI |           |
+| P16      |                  |                  | GPIO05    | SPI\_SS   |           |
+| 3V3      |                  |                  |           |           | POWER:3V3 |
+| 3V3      |                  |                  |           |           | POWER:3V3 |
+| 3V3      |                  |                  |           |           | POWER:3V3 |
+| P19      |                  |                  | GPIO22    | I2C\_SCL  |           |
+| P20      |                  |                  | GPIO21    | I2C\_SDA  |           |
+| GND      |                  |                  |           |           | GROUND    |
+| GND      |                  |                  |           |           | GROUND    |
+| GND      |                  |                  |           |           | GROUND    |
 
 
 #### 3. LED阵列编号
@@ -58,14 +58,13 @@ BPI:bit 板按照 5 * 5 排列方式焊接了25颗(编号0~24)1600万色全彩LE
 
 LED序号排布方式如下( 5 * 5)：
 
-<table>
-  <tr>  <td>20</td>  <td>15</td>  <td>10</td>  <td>5</td>  <td>0</td>  </tr>
-  <tr>  <td>21</td>  <td>16</td>  <td>11</td>  <td>6</td>  <td>1</td>  </tr>
-  <tr>  <td>22</td>  <td>17</td>  <td>12</td>  <td>7</td>  <td>2</td>  </tr>
-  <tr>  <td>23</td>  <td>18</td>  <td>13</td>  <td>8</td>  <td>3</td>  </tr>
-  <tr>  <td>24</td>  <td>19</td>  <td>14</td>  <td>9</td>  <td>4</td>  </tr>
-</table>
-
+|     |     |     |     |     |
+|-----|-----|-----|-----|-----|
+| 20  | 15  | 10  | 5   | 0   |
+| 21  | 16  | 11  | 6   | 1   |
+| 22  | 17  | 12  | 7   | 2   |
+| 23  | 18  | 13  | 8   | 3   |
+| 24  | 19  | 14  | 9   | 4   |
 
 
 ## 1. 有线连接板子
