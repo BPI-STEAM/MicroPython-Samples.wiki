@@ -230,57 +230,10 @@ LED序号排布方式如下( 5 * 5)：
 - 可以看到回显了`hello world`，说明你成功运行了程序。
 
 
-#### 2. 使用 uPyCraft 编程
-
-
-
-##### 1. 通过 repl 运行程序
-
-- [点此获取](https://github.com/DFRobot/uPyCraft/blob/master/uPyCraft_V0.30.exe) uPyCraft3.0开发工具，可以到[uPyCraft](https://github.com/DFRobot/uPyCraft)获取其他版本，启动软件的提示选 **是** 或 **否** 都无影响。
-
-- ![upycraft0](./Image/upycraft0.png)
-
-- 工具栏依次为 新建、打开、保存、运行、停止、连接、撤销、重做、语法检查、清理。
-
-- 我们点击 **连接**![upycraft1](./Image/upycraft1.png) ，可以看到，底下框出现 `>>>` 输入提示，这表示连接成功。
-
-- ![upycraft2](./Image/upycraft2.png)
-
-- 在 `>>>` 中写下你的第一段程序，例如：`print('Hello, World!')`。
-
-- ![upycraft3](./Image/upycraft3.png)
-
-- 回显 `Hello, World!`，即说明你成功的运行了你的第一段程序，你也可以继续输入代码来测试。
-
-
-##### 2. 通过 main.py 运行程序
-
-- 新建一个 main.py 文件，并写入以下内容。
-
-  ```python 
-  print('Hello, World!')
-  ```
-
-- 使用 `uPyCraft` 执行该文件，将文件放到与 `uPyCraft` 同一目录下。
-
-- ![upycraft4](./Image/upycraft4.png)
-
-- 然后回到 `uPyCraft` 工具中，点击工具栏左数第二项 **打开** ![图标打开](./Image/图标打开.png)，选择你的代码文件，点击打开。
-
-- ![upycraft5](./Image/upycraft5.png)
-
-- 软件将会载入该文件到编辑器中，点击工具栏左数第四项 **运行**![图标运行](./Image/图标运行.png) 即可。
-
-- ![upycraft6](./Image/upycraft6.png)、
-
-- 可以看到 `>>>`之上回显了 hello world!，说明已经成功的运行了 main.py ，注意 **运行** 前需要先 **连接** 板子。
-
 
 #### 3. 使用 PyCharm 编程
 
-使用该编程方式需要有一定的编程基础，这适合专业的开发人员，安装教程在此 [PyCharm MicroPython ](https://github.com/vlasovskikh/intellij-micropython)。
-
-
+使用该编程方式需要有一定的编程基础，这适合专业的开发人员，安装教程在此 [PyCharm MicroPython](https://github.com/vlasovskikh/intellij-micropython)。
 
 #### 4. 详解开发环境和工具
 
@@ -446,7 +399,7 @@ REPL的常用命令：
 
 
 
-#### 1. [输入年份判断闰年](http://www.runoob.com/python3/python3-leap-year.html)
+#### 1. 输入年份判断闰年
 
 - **闰年**是公历中的名词。普通年:能被4整除但不能被100整除的年份为普通**闰年**。（如2004年就是**闰年**，1999年不是**闰年**）；世纪年:能被400整除的为世纪**闰年**。 
 
@@ -472,7 +425,7 @@ REPL的常用命令：
 - 当在 REPL 时输入命令后，会提示你输入一个数值，输入后并按下确定键确认输入。
 
 
-#### 2. [生成斐波那契数列](http://www.runoob.com/python3/python3-fibonacci-sequence.html)
+#### 2. 生成斐波那契数列
 
 - 什么是**斐波那契数列**？它指的是，有这样一个数列 0, 1, 1, 2, 3, 5, 8, 13，特别指出：第0项是0，第1项是第一个1。从第三项开始，每一项都等于前两项之和。
 
@@ -502,7 +455,7 @@ REPL的常用命令：
 - 当在 REPL 时输入命令后，会提示你输入一个数值，并按下确定输入，比如我输入了的 5，则依次输出 五个项的 斐波那契数列（0 1 1 2 3）。
 
 
-##6. 启动无线模式
+## 6. 启动无线模式
 
 
 
@@ -576,7 +529,7 @@ REPL的常用命令：
 
   - 连接远端无响应，提示`WebREPL Remote IP Does not respond`，分析的情况是一种可能是与板子不同属一个网络，另一种可能是各种软件或硬件防火墙挡住了。
   - 连接密码错误，提示`WebREPL Password Error`，重新输入密码即可，也许你连到别人的板子去了呢。
-  - 出现问题时的操作，假设连不上，先用有线进去按Ctrl + D软复位核对连接，接着退出来换成无线连接。![wwifi12](./Image/wifi12.png)
+  - 出现问题时的操作，假设连不上，先用有线进去按 Ctrl + D 软复位核对连接，接着退出来换成无线连接。![wwifi12](./Image/wifi12.png)
 
 
 #### 3. 无线使用WebDAV
@@ -585,7 +538,7 @@ REPL的常用命令：
 - ![webdav02](./Image/webdav02.png)
 - 接着使用一些 WebDAV 工具来访问到板子的空间当中，这里使用`CarotDAV`来测试` Webdav `是否正常工作。
 - ![webdav03](./Image/webdav03.png)
-- 点击 `File` -> `New Connection` -> `WebDAV`。 
+- 点击 `File` -> `New Connection` -> `WebDAV`。  
 - ![webdav04](./Image/webdav04.png)
 - 此前已知我手上的板子 IP 是`192.168.2.116`，而你要在此填入你的板子IP，不是我的。
 - ![webdav05](./Image/webdav05.png)
@@ -593,22 +546,18 @@ REPL的常用命令：
 - ![webdav06](./Image/webdav06.png)
 - 最后你会看到你的板子的文件信息，并且可以将它当作一个网盘来操作。
 - ![webdav07](./Image/webdav07.png)
-- 关于 WebDAV 访问有很多更轻松、更好玩的的方式，在此就不展开了，想知道更多可以关注我的 GIT  。
+- 关于 WebDAV 访问有很多更轻松、更好玩的的方式，在此就不展开了，想知道更多可以关注我的 GIT 。
   - 使用 `Rclone` 实现的板子的磁盘映射，可以把板子当做一个磁盘来操作。
   - 通过 `WebDav` 实现的在线网页代码编辑器，在网页上随时开始你的编程。
 - 如果你想在无线环境下开始新的编程方式，你还需要启动一个功能，它可以设定指定的文件在修改后，会自动重新执行该文件，最终效果就是，你不需要再输入任何指令，只需要保存代码文件，代码就会自动重载执行。
-- 
-- 如图
-- 使用代码
 - 最后你可以将上述代码写到 boot.py 文件之中，使得开机默认上电就能拥有 启动 `WebDav` 服务 和 检查文件修改后执行 的功能。
-- 代码
+- [详情页面（暂无）]()。
 
 #### 4. 无线编程环境
 
 - 现在你可以使用新的开发方式，不同于过去的输入命令，只需要点击上传即可完成程序的运行。
 
-- 注意，使用该方法编程，建议使用VSCODE + WebDAV Upload插件来运行。
-
+- 注意，使用该方法编程，建议使用 VSCODE + WebDAV Upload 插件来运行。
 
 ## 7. 学习网络爬虫
 
