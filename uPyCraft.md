@@ -34,11 +34,11 @@
 
 - ![upycraft4](./Image/upycraft4.png)
 
-- 然后回到 `uPyCraft` 工具中，点击工具栏左数第二项 **打开** ![图标打开](./Image/图标打开.png)，选择你的代码文件，点击打开。
+- 然后回到 `uPyCraft` 工具中，点击工具栏左数第二项 **打开** ![图标打开](./Image/upycraft9.png)，选择你的代码文件，点击打开。
 
 - ![upycraft5](./Image/upycraft5.png)
 
-- 软件将会载入该文件到编辑器中，点击工具栏左数第四项 **运行**![图标运行](./Image/图标运行.png) 即可。
+- 软件将会载入该文件到编辑器中，点击工具栏左数第四项 **运行**![图标运行](./Image/upycraft9.png) 即可。
 
 - ![upycraft6](./Image/upycraft6.png)、
 
