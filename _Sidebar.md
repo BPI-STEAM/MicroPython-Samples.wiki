@@ -19,6 +19,8 @@
 
 #### [介绍如何使用 uPyCraft](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)
 
+#### [介绍如何使用 Auto 烧写与修复工具](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)
+
 ### 应用范例教程
 
 ### 个人编程记录
@@ -28,7 +30,5 @@
 #### 2. 自定义点数的骰子（未出）
 
 ### 未归纳的文档
-
-#### [HowToFlash](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)
 
 #### [HowToCode](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToCode)

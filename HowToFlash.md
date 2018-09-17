@@ -6,7 +6,7 @@
 
 # 烧写前的准备
 
-&emsp;&emsp;首先将您的 BitBpi 板子接入电脑，例如：Windows 会提示您有驱动需要安装，不用担心，直接点击自动下载安装即可，如果您不知道如何安装驱动，请到此处[如何安装CH340串口驱动](https://jingyan.baidu.com/article/c33e3f48dce50aea15cbb596.html)或下载相关驱动安装工具，例如：[驱动人生](http://www.160.com/) 或 [驱动精灵](http://www.drivergenius.com/) ，可以自动帮您解决驱动问题，而且在最新的 Windows 10 当中也会自动检测并帮您下载安装完成。
+&emsp;&emsp;以该节为基础[查看驱动](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki#2-%E6%9F%A5%E7%9C%8B%E9%A9%B1%E5%8A%A8)。
 
 # 板子连接成功如图
 
@@ -28,6 +28,8 @@
 
 - 上述程序经由相关 Python 脚本与`Pyinstller X86`模块打包而成。
 
+- 以上两工具均支持` AutoErase.exe --port COM4 --baud 115200 --port`的用法，具体可以看下方配置参数介绍。
+
 ## 使用 linux 系统
 
 ``` Shell
@@ -42,7 +44,7 @@ sudo esptool.py --chip esp32 --port COM3 --baud 1152000 write_flash -z --flash_m
 
 - `--port COM3` 指烧写端口，COM3是Windows环境下的串口命名，在Linux下则是/dev/ttyUSB0。
 
-- `--baud 1152000`，如果出现烧写错误，可以下调到460800，这会导致烧写的速度下降。
+- `--baud 921600`，如果出现烧写错误，可以下调到460800，这会导致烧写的速度下降。
 
 - `firmware.bin`，指烧写文件的位置，如果没有路径则默认是同一目录下。
 

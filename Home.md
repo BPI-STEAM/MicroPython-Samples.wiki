@@ -165,6 +165,7 @@ LED序号排布方式如下( 5 * 5)：
 
 - 以上即为成功烧写，如果失败请重试，仍然失败，请检查或设备的串口。
 
+- 更多细节可以查看[HowToFlash](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)。
 
 ## 3. Hello, World!  
 
