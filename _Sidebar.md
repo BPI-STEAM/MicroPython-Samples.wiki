@@ -19,7 +19,7 @@
 
 #### [介绍如何使用 uPyCraft](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)
 
-#### [介绍如何使用 Auto 烧写与修复工具](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)
+#### [介绍如何使用 Auto 固件工具](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)
 
 ### 应用范例教程
 
