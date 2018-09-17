@@ -116,7 +116,7 @@ LED序号排布方式如下( 5 * 5)：
 
 #### 1. 获取 开发套件
 
-- [点击此处](https://codeload.github.com/BPI-STEAM/BPI-BIT-MicroPython/zip/master)直接下载目前最新的开发套件（约30M）。
+- [点击此处](https://codeload.github.com/BPI-STEAM/BPI-BIT-MicroPython/zip/master)直接下载目前最新的开发套件（约40M）。
 
 - 后续更新在此获取 [BPI-BIT-MicroPython](https://github.com/BPI-STEAM/BPI-BIT-MicroPython) ，推荐使用 [GitHub-DeskTop](https://desktop.github.com) 工具随时同步更新套件。
 
@@ -383,7 +383,7 @@ REPL的常用命令：
      View.Show()
      ```
 
-   - 使用 `runfile main.py` 或 `uPyCraft`点击运行执行均可。
+   - 使用 `runfile main.py` 执行即可。
 
    - ![mpfshell14](./Image/mpfshell14.png)
 
@@ -473,9 +473,9 @@ REPL的常用命令：
   - 是否需要重启板子（复位输入y，否则输入 n）
   - ![wifi13](./Image/wifi13.png)
 
-- 在配网模式下，如果从来没有配网过，板子最初会自动连接 WIFI 名称` webduino.io ` 密码` webduino `的 WIFI 热点。
+- 在配网模式下，如果从来没有配网过，板子最初会自动连接 WIFI 名称 ` webduino.io ` 密码 ` webduino ` 的 WIFI 热点。
 
-- 如果附近没有该热点，将会输出`no AP found`，而我的环境里提前准备了这个热点，因此会得到一个IP地址`192.168.1.214`, 并且在 10 秒内没有连上 WIFI 就会停下来，此时认为连接失败，按Enter键继续输入命令即可。
+- 如果附近没有该热点，将会输出`no AP found`，而我的环境里提前准备了这个热点，因此会得到一个IP地址`192.168.10.185`, 并且在 10 秒内没有连上 WIFI 就会停下来，此时认为连接失败，按Enter键继续输入命令即可（10秒是函数默认值，可以自己修改`wifi.start(10)`）。
 
 - ![wifi02](./Image/wifi02.png)
 
@@ -487,7 +487,7 @@ REPL的常用命令：
 
 - ![wifi05](./Image/wifi05.png)
 
-- 如果期间工具运行出错，请使用其他串口工具查看输出信息，例如 Tools 目录下的`Windows-ComDbg.zip`。
+- 如果期间工具运行出错，请使用其他串口工具查看输出信息，例如 Tools 目录下的 `Windows-ComDbg.zip` 。
 
 - ![wifi06](./Image/wifi06.png)
 
@@ -495,7 +495,7 @@ REPL的常用命令：
 
 - ![wifi04](./Image/wifi04.png)
 
-- 以`Android-SmartConfig.apk`为例，先将手机连入WIFI，然后再将让板子也连入同一个WIFI，再到软件中输入所连WIFI的密码，这将告知板子，如何连接到该WIFI。
+- 以 `Android-SmartConfig.apk` 为例，先将手机连入WIFI，然后再将让板子也连入同一个WIFI，再到软件中输入所连WIFI的密码，这将告知板子，如何连接到该WIFI。
 
 - ![wifi10](./Image/wifi10.png)
 
@@ -503,8 +503,8 @@ REPL的常用命令：
 
 - ![wifi08](./Image/wifi08.png)
 
-- 等待一会，如果卡在了配网模式没有成功，则会在两分钟内会自动重启。而当配网成功后，LED 灯会变成 **微亮**，此时 `repl` 会输出板子连上 WIFI 得到的 IP 地址，如下图为：`192.168.2.116`，并且 值得注意的是 3de1 就对应的是板子的名称，这个名称以后会用到。
-
+- 等待一会，如果卡在了配网模式没有成功，则会在两分钟内会自动重启。而当配网成功后，LED 灯会变成 **微亮**，此时 `repl` 会输出板子连上 WIFI 得到的 IP 地址，如下图为：`192.168.10.185`，并且 值得注意的是 3de1 就对应的是板子的名称，这个名称以后会用到。
+i 
 - ![wifi07](./Image/wifi07.png)
 
 -  并且在手机上，也会看到板子的 IP 地址，此时板子已经完成了网络配置。
@@ -525,12 +525,12 @@ REPL的常用命令：
 
 - 在这之前先进入 `repl` 输入 `import wifi_setup ` 启动网络配置流程。
 
-- 根据步骤依次为（e、n、tgoffice、tu9u2017、y）
+- 根据步骤依次为（e、n、webduino.io、webduino、y）
 
   - 启动网络服务配置（启动输入 e，停止输入 d）
   - 设置WIFI联网模式（通常模式输入 n，配网模式输入 s）
-  - 设置连接的WIFI热点名称（例如：'tgoffice'）
-  - 设置连接的WIFI热点密码（例如：'tu9u2017'）
+  - 设置连接的WIFI热点名称（例如：'webduino.io'）
+  - 设置连接的WIFI热点密码（例如：'webduino'）
   - 是否需要重启板子（复位输入y，否则输入 n）
   - ![wifi14](./Image/wifi14.png)
 
@@ -547,7 +547,7 @@ REPL的常用命令：
   - 是否需要重启板子（复位输入y，否则输入 n）
   - ![wifi01](./Image/wifi01.png)
 
-- 此前我已经知道了板子现在的 IP为 `192.168.2.116`，如果不知道可以重新上电查看，接着使用`mpfshell` ，输入`ws:192.168.2.116,1234`， 其中`,1234`是我此前设定的连接密码（前一章），你也可以现在不输入，但待会也一样会提示你输入密码的。（注意是英文输入法的逗号）
+- 此前我已经知道了板子现在的 IP为 `192.168.10.185`，如果不知道可以重新上电查看，接着使用`mpfshell` ，输入`ws:192.168.10.185,1234`， 其中`,1234`是我此前设定的连接密码（前一章），你也可以现在不输入，但待会也一样会提示你输入密码的。（注意是英文输入法的逗号）
 
 - ![wifi11](./Image/wifi11.png)
 
@@ -568,7 +568,7 @@ REPL的常用命令：
 - ![webdav03](./Image/webdav03.png)
 - 点击 `File` -> `New Connection` -> `WebDAV`。  
 - ![webdav04](./Image/webdav04.png)
-- 此前已知我手上的板子 IP 是`192.168.2.116`，而你要在此填入你的板子IP，不是我的。
+- 已知我手上的板子 IP 是`192.168.2.116`，而你要在此填入你的板子IP，而不是我的。
 - ![webdav05](./Image/webdav05.png)
 - 然后勾选一个选项，这个可以减少不必要的提示信息，当然你也可以不管。
 - ![webdav06](./Image/webdav06.png)
