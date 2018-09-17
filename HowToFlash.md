@@ -18,11 +18,11 @@
 
 ## 使用 windows 系统
 
-- 运行 ![AutoFlash.exe](HowToFlash/AutoFlash.exe.png) 程序会自动查找最新插入的串口并将同一目录下的`fimware.bin`文件一键烧写至芯片当中。
+- 运行 `AutoFlash.exe` 程序会自动查找最新插入的串口并将同一目录下的`fimware.bin`文件一键烧写至芯片当中。
 
 - ![AutoFlashRunning](HowToFlash/AutoFlashRunning.png) 。
 
-- 使用 ![AutoErase.exe](HowToFlash/AutoErase.exe.png) 程序可以将固件擦除，如果此前有其他固件存在，或遇到了不可解决的问题，均可通过该修复工具重置板子后烧写固件。
+- 使用 `AutoErase.exe` 程序可以将固件擦除，如果此前有其他固件存在，或遇到了不可解决的问题，均可通过该修复工具重置板子后烧写固件。
 
 - ![AutoEraseRunning](HowToFlash/AutoEraseRunning.png) 。
 
