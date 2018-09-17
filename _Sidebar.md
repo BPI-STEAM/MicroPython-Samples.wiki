@@ -17,7 +17,7 @@
 
 ### 外部工具配置教程
 
-#### [介绍如何使用 uPyCraft](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)
+#### [介绍如何使用 uPyCraft](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/uPyCraft)
 
 #### [介绍如何使用 Auto 固件工具](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)
 
