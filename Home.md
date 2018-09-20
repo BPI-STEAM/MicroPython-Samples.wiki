@@ -462,9 +462,7 @@ REPL的常用命令：
 
 #### 1. 连接 WIFI 热点
 
-##### 1. 手机配网模式
-
-- 在配网模式下，如果从来没有配网过，板子最初会自动连接 WIFI 名称 ` webduino.io ` 密码 ` webduino ` 的 WIFI 热点。
+- 简单介绍一下，在配网模式下，如果从来没有配网过，板子最初会自动连接 WIFI 名称 ` webduino.io ` 密码 ` webduino ` 的 WIFI 热点。
 
 - 如果附近没有该热点，将会输出`no AP found`，而我的环境里提前准备了这个热点，因此会得到一个IP地址`192.168.10.185`, 并且在 10 秒内没有连上 WIFI 就会停下来，此时认为连接失败，按Enter键继续输入命令即可（10秒是函数默认值，可以自己修改`wifi.start(10)`）。
 
@@ -521,13 +519,9 @@ i
   WIFI_PSWD = '你的WIFI热点密码'
   ```
 
-- 与 mpfshell 同一个目录中使用 `put smc_cfg.py`
-  - 启动网络服务配置（启动输入 e，停止输入 d）
-  - 设置WIFI联网模式（通常模式输入 n，配网模式输入 s）
-  - 设置连接的WIFI热点名称（例如：'webduino.io'）
-  - 设置连接的WIFI热点密码（例如：'webduino'）
-  - 是否需要重启板子（复位输入y，否则输入 n）
-  - ![wifi14](./Image/wifi14.png)
+- 与 `mpfshell` 同一个目录中使用 `put smc_cfg.py`, 将其替换掉现在的 WIFI 连接配置。
+
+- 你也可以直接在 `repl` 中输入 'wifi.network.smartcoinfig()'， 来手动启动配网模式，而不是使用开机按键触发。
 
 #### 2. 无线使用REPL
 
