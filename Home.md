@@ -58,14 +58,29 @@ BPI:bit 板按照 5 * 5 排列方式焊接了25颗(编号0~24)1600万色全彩LE
 
 LED序号排布方式如下( 5 * 5)：
 
-|     |     |     |     |     |
+| ↖  |  ↑  |  ↑  |  ↑  |  ↗ |
 |-----|-----|-----|-----|-----|
 | 20  | 15  | 10  | 5   | 0   |
 | 21  | 16  | 11  | 6   | 1   |
 | 22  | 17  | 12  | 7   | 2   |
 | 23  | 18  | 13  | 8   | 3   |
 | 24  | 19  | 14  | 9   | 4   |
+| ↙  |  ↓  |  ↓  |  ↓  |  ↘ |
+  
 
+#### 3. 板上的其他定义
+
+| Interface          | IO      | Mode                                |
+|--------------------|---------|-------------------------------------|
+| Light Sensor(L)    | GPIO 36 | Analog Input                        |
+| Light Sensor(R)    | GPIO 39 | Analog Input                        |
+| Temperature Sensor | GPIO 34 | Analog Input                        |
+| Buzzer             | GPIO 25 | PWM(Digital Output) / Analog Output |
+| RGB_LED            | GPIO 4  | Digital Output                      |
+| MPU9250_SCL        | GPIO 22 | Digital Output                      |
+| MPU9250_SDA        | GPIO 21 | Digital Output                      |
+| MPU9250_INT        | GPIO 16 | Digital Input                       |
+| R_LED(SPI_SCK)     | GPIO 18 | Digital Output                      |
 
 ## 1. 有线连接板子
 
@@ -197,7 +212,9 @@ LED序号排布方式如下( 5 * 5)：
 
 - ![mpfshell1](./Image/mpfshell1.png)
 
-- 提示：首次启动板子，第一次会连接失败，根据提示 `try again` 重试即可，因此要注意红色的提示信息。
+- 现在的提示：首次启动板子，建议等待滚动完成后才连接，否则将会复位板子，或等待5秒或更长时间后才连接成功。
+
+- 过去的提示：首次启动板子，第一次会连接失败，根据提示 `try again` 重试即可，因此要注意红色的提示信息。
 
 - ![mpfshell2](./Image/mpfshell2.png)
 
