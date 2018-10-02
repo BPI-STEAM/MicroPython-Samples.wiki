@@ -253,7 +253,7 @@ LED序号排布方式如下( 5 * 5)：
 
 #### 3. 使用 PyCharm 编程
 
-使用该编程方式需要有一定的编程基础，这适合专业的开发人员，安装教程在此 [PyCharm MicroPython](https://github.com/vlasovskikh/intellij-micropython)。
+使用方法在这里[Pycharm IDE 中 使用 Mpfshell 插件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/Pycharm)
 
 #### 4. 详解开发环境和工具
 
