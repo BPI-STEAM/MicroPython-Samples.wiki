@@ -36,7 +36,7 @@
 sudo esptool.py --chip esp32 --port COM3 --baud 1152000 write_flash -z --flash_mode dio --flash_freq 40m 0x1000 firmware.bin
 ```
 
-- 在此之前需用户安装 python2.7 与安装其依赖项 esptool ，例如`pip install esptool`。
+- 在此之前需用户安装 python 与安装其依赖项 esptool ，例如`pip install esptool`。
 
 - esptool.py 是 ESP 芯片系列的烧写脚本工具。
 
@@ -52,7 +52,7 @@ sudo esptool.py --chip esp32 --port COM3 --baud 1152000 write_flash -z --flash_m
 
 ## 在 Python 解释器环境当中执行烧写
 
-- [AutoFlash.py](https://github.com/junhuanchen/BPI-BIT-MpyDevelop/blob/master/HowToFlash/AutoFlash.py) 分别为Fast和Safe，即为快速烧写和安全烧写，除了烧写速度以外没有区别，可在Py代码中查阅得知。
+- [AutoFlash.py](https://github.com/junhuanchen/BPI-BIT-MpyDevelop/blob/master/HowToFlash/AutoFlash.py) 跟Linux的Shell一致，可在Py代码中查阅得知。
 
 - [AutoErase.py](https://github.com/junhuanchen/BPI-BIT-MpyDevelop/blob/master/HowToFlash/AutoErase.py) 是指擦除当前硬件的固件，当遇到无法解决的问题时候，可以尝试擦除。
 
