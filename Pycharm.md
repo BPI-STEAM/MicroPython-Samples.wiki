@@ -10,7 +10,7 @@
 
 - 此前先安装 JetBrains PyCharm Community Edition 最新 2018 可以免费使用，后[点此获取](https://raw.githubusercontent.com/BPI-STEAM/BPI-BIT-MicroPython/master/Tools/intellij-micropython-1.1.0.zip) intellij-micropython插件包，具体安装过程之后附图，需要在设置中 选择从本地硬盘安装插件。
 
-- 这个插件版本和官方的不同，是基于我的mpfshell改的，也就是说，你只要知道原来的 mpfshell 有什么功能就可以了，它只是把输入命令的操作简化到图形按钮了。
+- 这个插件版本和官方的不同，是基于我的 mpfshell 改的，也就是说，你只要知道原来的 mpfshell 有什么功能就可以了，它只是把输入命令的操作简化到图形按钮了。
 
 ##### 2. 安装 intellij-micropython-1.1.0 插件
 
@@ -42,9 +42,11 @@
 
 - 准备一个项目，并添加一个文件，如图。
 
+- ![pycharm03](./Image/pycharm03.png)
+
 - 先配置一下当前的文件，如图操作即可。
 
-- ![pycharm03](./Image/pycharm03.png)
+- ![pycharm03](./Image/pycharm10.png)
 
 - 设置一下 Name 和 Path 就可以了。
 
