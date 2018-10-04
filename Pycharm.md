@@ -8,7 +8,7 @@
 
 - [官方GIT](https://github.com/vlasovskikh/intellij-micropython) 
 
-- 此前先安装 JetBrains PyCharm Community Edition 最新 2018 可以免费使用，后[点此获取](https://raw.githubusercontent.com/BPI-STEAM/BPI-BIT-MicroPython/master/Tools/intellij-micropython-1.1.0.zip) intellij-micropython插件包，具体安装过程之后附图，需要在设置中 选择从本地硬盘安装插件。
+- 此前先安装 [JetBrains PyCharm Community Edition](http://www.jetbrains.com/pycharm/download/) 最新 2018 社区版可以免费使用，后[点此获取](https://raw.githubusercontent.com/BPI-STEAM/BPI-BIT-MicroPython/master/Tools/intellij-micropython-1.1.0.zip) intellij-micropython插件包，具体安装过程之后附图，需要在设置中 选择从本地硬盘安装插件。
 
 - 这个插件版本和官方的不同，是基于我的 mpfshell 改的，也就是说，你只要知道原来的 mpfshell 有什么功能就可以了，它只是把输入命令的操作简化到图形按钮了。
 

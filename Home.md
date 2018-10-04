@@ -184,6 +184,7 @@ LED序号排布方式如下( 5 * 5)：
 
 - 更多细节可以查看[HowToFlash](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)。
 
+
 ## 3. Hello, World!  
 
 
@@ -194,7 +195,7 @@ LED序号排布方式如下( 5 * 5)：
 
 #### 1. 使用 MpfShell 编程
 
-
+- 提示，往下使用之前，请先烧写 MicroPython 固件。
 
 ##### 1. 通过 repl 运行程序
 
@@ -223,6 +224,8 @@ LED序号排布方式如下( 5 * 5)：
 - 当显示 `Connected to esp32` 时，就可以确认板子已成功连接。
 
 - 此时再次输入 `repl`，进入基础编程环境，并写下你的第一段程序，例如：`print('Hello, World!')`。
+
+- 提示：最新的固件在开机时的 REPL 可能会出现 `no found AP`，想要停止它可以输入`wifi.close()`，这不影响板子的外部操作，只是会影响 REPL 的输出位置，固件设定板子上电就会自动执行联网，其联网配置文件在内部的`smc_cfg.py`，由于每个人的环境不一样，所以默认的是连接`webduino.io/webduino`，它输出的讯息只会影响显示，不影响功能。
 
 - ![mpfshell3](./Image/mpfshell3.png)
 
