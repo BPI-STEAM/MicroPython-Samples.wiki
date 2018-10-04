@@ -28,7 +28,7 @@
 
 #### 0. 设置板子连接参数
 
-- 如图设置的参数，选择esp8266（esp32），以及设置板子的路径，可以自己设置，相当于 mpfshell 的 open 参数。（Windows不一定有效，因为没有用Mpfshell的接口）
+- 如图设置的参数，选择esp8266（esp32），以及设置板子的路径，可以自己设置，相当于 mpfshell 的 open 参数。Detect可以自动查找插入的设备路径（在Windows不一定有效，因为没有用 Mpfshell 的接口），如果想要无线连接可以直接填 ws:192.168.1.1,1234 ( 和 mpfshell 一样)
 
 - ![pycharm08](./Image/pycharm08.png)
 
