@@ -15,23 +15,29 @@
 
 #### [启动无线模式](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki#5-%E5%AE%9E%E7%8E%B0%E5%9F%BA%E7%A1%80%E7%AE%97%E6%B3%95)
 
-### 外部工具配置教程
+### 编程工具详解
 
-#### [详细介绍 Mpfshell 功能](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/Mpfshell)
+#### [Mpfshell 使用说明书](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/Mpfshell)
 
-#### [Pycharm IDE 中 使用 Mpfshell 插件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/Pycharm)
+#### [配置 Pycharm MicroPython 开发工具](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/Pycharm)
 
-#### [介绍如何使用 uPyCraft](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/uPyCraft)
+#### [Auto系列 一键烧写固件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)
 
-#### [介绍如何使用 Auto 固件工具](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)
+#### [uPyCraft IDE 使用示范](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/uPyCraft)
 
-### 应用范例教程
+### 编程范例笔记
 
-### 个人编程记录
+#### 1. 爬取城市天气数据（需要联网）
 
-#### 1. 爬取城市天气数据（未出）
+#### 2. 自定义点数的骰子（桌游必备）
 
-#### 2. 自定义点数的骰子（未出）
+### 固件移植笔记
+
+#### 1. MicroPython 移植笔记
+
+#### 2. WebDAV 移植笔记
+
+#### 3. smartconfig 设计演变过程
 
 ### 未归纳的文档
 
