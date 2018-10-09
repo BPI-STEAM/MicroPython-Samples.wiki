@@ -1,6 +1,18 @@
 
-#### 使用 Pycharm 编程
+# Document
 
+![logo](Home/logo.jpg)
+
+## 使用 Pycharm 编程
+
+[TOC]
+
+### 1. 安装 Python 3.6 
+### 2. 安装 Pycharm IDE 社区版
+### 3. 安装 Pycharm MicroPython 插件
+### 4. 新建一个项目
+### 5. 运行一个文件
+### 6. 直接使用 Mpfshell 
 
 ##### 1. 认识 intellij-micropython-1.1.0 插件
 
@@ -65,3 +77,5 @@
 - 常见失败如下图，和mpfshell是一样的，因为底层一样。
 
 - ![pycharm13](./Image/pycharm13.png)
+
+[回到开头](#document)
