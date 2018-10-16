@@ -22,7 +22,7 @@
 
 - ![AutoFlashRunning](HowToFlash/AutoFlashRunning.png) 。
 
-- 使用 `AutoErase.exe` 程序可以将固件擦除，如果此前有其他固件存在，或遇到了不可解决的问题，均可通过该修复工具重置板子后烧写固件。
+- 使用 `AutoErase.exe` 程序可以将固件擦除，如果此前有其他固件存在，或遇到了不可解决的问题，均可通过该修复工具重置板子后烧写固件，注意，它会将板子的所有文件全部删除。
 
 - ![AutoEraseRunning](HowToFlash/AutoEraseRunning.png) 。
 
