@@ -8,7 +8,7 @@
 
 #### 1.4. [Hello, World!](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki#3-helloworld)
 
-#### 1.5. [控制硬件外设](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki#4-%E6%8E%A7%E5%88%B6%E7%A1%AC%E4%BB%B6%E5%A4%96%E8%AE%BE)
+#### 1.5. [点亮各种LED](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki#4-%E6%8E%A7%E5%88%B6%E7%A1%AC%E4%BB%B6%E5%A4%96%E8%AE%BE)
 
 #### 1.6 [启动无线模式*](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki#5-%E5%AE%9E%E7%8E%B0%E5%9F%BA%E7%A1%80%E7%AE%97%E6%B3%95)
 
