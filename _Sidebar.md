@@ -19,11 +19,7 @@
 
 #### [Mpfshell 使用说明书](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/Mpfshell)
 
-<<<<<<< HEAD
-#### [配置 Pycharm MicroPython 开发工具](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/Pycharm)
-=======
 #### [使用 Pycharm IDE 编程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/Pycharm)
->>>>>>> ab59c65623098a43c98926f75b5ad04639fabd5a
 
 #### [Auto系列 一键烧写固件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)
 
