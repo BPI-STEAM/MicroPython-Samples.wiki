@@ -23,7 +23,9 @@
 
 ### [Auto 系列一键烧写](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)
 
-## 娱乐，体验一下？（以 MicroBit 为基础）
+## 娱乐，体验一下？
+
+（以 MicroBit 为基础）
 
 ### 2. [面板滚动文字](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
@@ -43,9 +45,13 @@
 
 ## 应用，尝试一下？
 
-### 1. 爬取城市天气数据（联网前提）
+### 1. 爬取城市天气数据
 
-### 2. 自定义点数的骰子（桌游必备）
+（前提联网）
+
+### 2. 自定义点数的骰子
+
+（桌游必备）
 
 ### 3. 水滴平衡模拟器
 
