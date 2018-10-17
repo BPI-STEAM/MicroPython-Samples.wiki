@@ -1,39 +1,78 @@
-### 1. 板子，认识一下？
 
-#### 1.1. [认识 BPI:bit](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki#0-%E8%AE%A4%E8%AF%86-bpibit)
+# 目录
 
-#### 1.2. [有线连接板子](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki#1-%E6%9C%89%E7%BA%BF%E8%BF%9E%E6%8E%A5%E6%9D%BF%E5%AD%90)
+## 板子，认识一下？
 
-#### 1.3. [获取开发套件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki#2-%E8%8E%B7%E5%8F%96%E5%BC%80%E5%8F%91%E5%A5%97%E4%BB%B6)
+### 1. [认识 BPI:bit](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
-#### 1.4. [Hello, World!](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki#3-helloworld)
+### 2. [获取开发套件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
-#### 1.5. [点亮各种LED](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki#4-%E6%8E%A7%E5%88%B6%E7%A1%AC%E4%BB%B6%E5%A4%96%E8%AE%BE)
+### 3. [有线连接板子](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
-#### 1.6 [启动无线模式*](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki#5-%E5%AE%9E%E7%8E%B0%E5%9F%BA%E7%A1%80%E7%AE%97%E6%B3%95)
+### 5. [尝试烧写板子](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
-### 工具，尝试一下？
+### 6. [Hello, World!](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
-#### [Mpfshell 详细文档](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/Mpfshell)
+### 7. [点亮各种LED](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
-#### [Pycharm IDE 编程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/Pycharm)
+## 工具，了解一下？
 
-#### [Auto 系列一键烧写](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)
+### [Mpfshell 详细文档](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/Mpfshell)
 
-### 范例，体验一下？
+### [Pycharm IDE 编程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/Pycharm)
 
-#### 1. 爬取城市天气数据（联网前提）
+### [Auto 系列一键烧写](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToFlash)
 
-#### 2. 自定义点数的骰子（桌游必备）
+## 娱乐，体验一下？（以 MicroBit 为基础）
 
-### 笔记，陶冶一下？
+### 2. [面板滚动文字](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
-#### 1. MicroPython 移植笔记
+### 3. [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
-#### 2. WebDAV 移植笔记
+### 4. [面板按键检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
-#### 3. smartconfig 设计演变过程
+### 5. [获取环境温度](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
-### 废弃文档，也许有用。
+### 6. [播放MIDI音乐](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
-#### [HowToCode](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/HowToCode)
+### 7. [检测手势操作](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+
+### 8. [指南针](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+
+### 9. [自由定义手势*](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+
+## 应用，尝试一下？
+
+### 1. 爬取城市天气数据（联网前提）
+
+### 2. 自定义点数的骰子（桌游必备）
+
+### 3. 水滴平衡模拟器
+
+## 进阶，不来一下？
+
+### 1. [启动无线模式](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+
+### 2. [无线连接板子](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+
+### 3. [无线编程模式](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+
+### 4. [远程控制板子](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+
+### 5. [搭建基础网站](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+
+### 6. [在线代码编程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+
+### 7. [网络爬虫示例](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+
+### 8. [提供网络服务](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+
+### 9. [控制智能家居](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+
+## 笔记，陶冶一下？
+
+### 1. MicroPython 移植笔记
+
+### 2. WebDAV 移植笔记
+
+### 3. smartconfig 设计演变过程
