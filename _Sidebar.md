@@ -39,7 +39,7 @@
 
 ### 7. [检测手势操作](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
-### 8. [指南针](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 8. [做一个指南针](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
 ### 9. [自由定义手势*](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
