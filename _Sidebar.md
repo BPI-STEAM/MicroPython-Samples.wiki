@@ -43,6 +43,10 @@
 
 ### 9. [自由定义手势*](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
 
+## 基础，学习一下？
+
+### 1. [实现基础算法](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+
 ## 应用，尝试一下？
 
 ### 1. 爬取城市天气数据
