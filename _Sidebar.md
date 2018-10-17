@@ -1,4 +1,3 @@
-# document
 ### 1. 板子，认识一下？
 
 #### 1.1. [认识 BPI:bit](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki#0-%E8%AE%A4%E8%AF%86-bpibit)
