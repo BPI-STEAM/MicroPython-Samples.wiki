@@ -1,11 +1,9 @@
 
 # Document
 
-![logo](Home/logo.jpg)
+![logo](logo.jpg)
 
 ## 使用 Pycharm 编程
-
-[TOC]
 
 ### 1. 安装 Python 3.6 
 
