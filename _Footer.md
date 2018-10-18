@@ -1,5 +1,5 @@
 
-[回到标题](#document) / [回到主页](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/get_developmentkit) / [问与答](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/issues) / [工具集](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases) / [开发进程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/projects)
+[回到标题](#document) / [回到主页](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki) / [问与答](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/issues) / [工具集](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases) / [开发进程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/projects)
 
 [菜鸟教程](http://www.runoob.com/python3/python3-basic-syntax.html) / [英文文档（实时）](http://docs.micropython.org/en/latest/esp8266/quickref.html) / [中文文档（过时）](https://docs.singtown.com/micropython/zh/latest/esp32/library/index.html) / [Microbit 文档](https://microbit-micropython.readthedocs.io/en/latest/)
 
