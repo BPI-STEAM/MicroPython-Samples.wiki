@@ -110,4 +110,4 @@ repl 的常用命令：
 
 ### 3. 使用 PyCharm 编程
 
-使用方法在这里[Pycharm IDE 中 使用 Mpfshell 插件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/Pycharm)
+使用方法在这里[Pycharm IDE 中 使用 Mpfshell 插件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/pycharm)
