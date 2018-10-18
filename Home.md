@@ -1,8 +1,11 @@
+
+# Document
+
 ![logo](logo.jpg)
 
-# BPI:bit 轻松上手教程
+## BPI:bit 轻松上手教程
 
-## 请按以下顺序依次浏览上手教程。
+### 请按以下顺序依次浏览上手教程。
 
 ### 1. [认识 BPI:bit](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_Introduction)
 
