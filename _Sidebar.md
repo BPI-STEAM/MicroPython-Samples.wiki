@@ -81,4 +81,4 @@
 
 ### 2. WebDAV 移植笔记
 
-### 3. smartconfig 设计演变过程
+### 3. smartconfig 设计演变
