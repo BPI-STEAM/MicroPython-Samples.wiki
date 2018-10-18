@@ -9,14 +9,13 @@
 
 ### 1. 安装 Python 3.6 
 
-
-
 - 获取 [Python ](https://www.python.org/downloads/) 最新版本（3.6 +)
 - 使用 windows 系统 [点此下载](https://www.python.org/ftp/python/3.7.0/python-3.7.0.exe ) 
 - 安装界面设置如下![](Pycharm/02.png)
 - 此时系统已经拥有了Python。
 
 ### 2. 安装 Pycharm 社区版
+
 - 获取 [Pycharm ](https://www.python.org/downloads/) 最新版本（2018.3 +)
 - 使用 windows 系统 [点此下载](https://download.jetbrains.8686c.com/python/Pycharm-community-2018.2.3.exe ) (community版免费使用)
 - 重要的提示一，Windows系统下程序安装和项目必须在系统盘下（路径保持一致）
@@ -36,7 +35,7 @@
 
 ### 4. 安装 MicroPython 插件
 
-- 在 [Tools](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/tree/master/Tools) 目录下存放着 [intellij-micropython-1.1.0.zip](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/blob/master/Tools/intellij-micropython-1.1.0.zip) 插件文件，关于该插件的资料在 [官方介绍](http://plugins.jetbrains.com/plugin/9777-micropython)  和 [官方GIT](https://github.com/vlasovskikh/intellij-micropython) 
+- 在 [release](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases) 目录下存放着 [intellij-micropython-1.1.0.zip]() 插件文件，关于该插件的资料在 [官方介绍](http://plugins.jetbrains.com/plugin/9777-micropython)  和 [官方GIT](https://github.com/vlasovskikh/intellij-micropython) 
 - 下载好 `intellij-micropython-1.1.0` 插件，放在你知道的地方，进入 JetBrains Pycharm Community Edition 的 File -> Settings -> plugins -> Install plugins from disk
 - ![](Pycharm/07.png)
 - ![](Pycharm/08.png)
