@@ -86,4 +86,4 @@ LED序号排布方式如下（5 * 5）：
 
 ### 4. 板子的使用方法
 
-- 让我们开始第一步吧[获取开发套件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/get_developmentkit。
+- 让我们开始第一步吧[获取开发套件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/get_developmentkit)。
