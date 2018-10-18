@@ -27,25 +27,25 @@
 
 （以 MicroBit 为基础）
 
-### 2. [面板滚动文字](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 2. [面板滚动文字]
 
-### 3. [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 3. [面板显示图像]
 
-### 4. [面板按键检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 4. [面板按键检测]
 
-### 5. [获取环境温度](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 5. [获取环境温度]
 
-### 6. [播放MIDI音乐](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 6. [播放MIDI音乐]
 
-### 7. [检测手势操作](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 7. [检测手势操作]
 
-### 8. [做一个指南针](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 8. [做一个指南针]
 
-### 9. [自由定义手势*](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 9. [自由定义手势*]
 
 ## 基础，学习一下？
 
-### 1. [实现基础算法](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 1. [实现基础算法]
 
 ## 应用，尝试一下？
 
@@ -61,23 +61,23 @@
 
 ## 进阶，不来一下？
 
-### 1. [启动无线模式](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 1. [启动无线模式]
 
-### 2. [无线连接板子](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 2. [无线连接板子]
 
-### 3. [无线编程模式](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 3. [无线编程模式]
 
-### 4. [远程控制板子](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 4. [远程控制板子]
 
-### 5. [搭建基础网站](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 5. [搭建基础网站]
 
-### 6. [在线代码编程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 6. [在线代码编程]
 
-### 7. [网络爬虫示例](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 7. [网络爬虫示例]
 
-### 8. [提供网络服务](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 8. [提供网络服务]
 
-### 9. [控制智能家居](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/)
+### 9. [控制智能家居]
 
 ## 笔记，陶冶一下？
 
