@@ -3,6 +3,8 @@
 
 ![logo](logo.jpg)
 
+提示：第一次阅读仅需一分钟快速浏览该部分，以后学习过程中需要用到什么的时候还会再次参考此处提供的硬件资料，有关硬件的原理图或DataSheet更多可以到[BPI-BIT](https://github.com/BPI-STEAM/BPI-BIT)获取。
+
 ## 认识 BPI:bit
 
 本产品采用 ESP-WROOM-32 作为核心进行设计，支持蓝牙、BLE等多种通信方式。
@@ -12,7 +14,7 @@
 - 520KB RAM
 - Wi-Fi & BLE
 
-正面具有25颗（ 5 * 5 ）可编程 LED 灯，单GPIO控制，单颗 16777216 色显示；并且正面还具有 2 个用户可编程按键。
+正面具有 25 颗（ 5 * 5 ）可编程 LED 灯，单GPIO控制，单颗 16777216 色显示；并且正面还具有 2 个用户可编程按键。
 
 ### 1. 外设一览
 
@@ -84,4 +86,4 @@ LED序号排布方式如下（5 * 5）：
 
 ### 4. 板子的使用方法
 
-- [让我们开始第一步吧]()。
+- 让我们开始第一步吧[获取开发套件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/get_developmentkit。
