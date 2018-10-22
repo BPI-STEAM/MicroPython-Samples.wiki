@@ -1,7 +1,9 @@
 
+# Document
+
+![logo](logo.jpg)
+
 ## 6. 启动无线模式
-
-
 
 #### 1. 连接 WIFI 热点
 
