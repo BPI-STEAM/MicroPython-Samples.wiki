@@ -10,7 +10,7 @@
 | -------- | ---------------- | -------- | ------------------- |
 | Windows  | WIN7 - WIN10     | 正常     | 原生 CMD 不支持 TAB |
 | Linux    | Lubuntu - Ubuntu | 正常     | 原生 Shell 支持 TAB |
-| Mac      | Darwin           | 待测     | 未知                |
+| Mac      | Darwin           | 正常     | 与 Unix 均一致      |
 
 
 
