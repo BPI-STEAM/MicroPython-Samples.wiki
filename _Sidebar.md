@@ -27,7 +27,7 @@
 
 （以 MicroBit 为基础）
 
-### 2. [面板滚动文字]
+### 2. [面板滚动文字](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_scroll_text)
 
 ### 3. [面板显示图像]
 
