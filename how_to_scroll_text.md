@@ -39,7 +39,7 @@ display.scroll("Hello, World!")
 
 ## 实测效果
 
-![](how_to_scroll_text/)
+![](how_to_scroll_text/scroll.gif)
 
 ## 疑难解答
 
