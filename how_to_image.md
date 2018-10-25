@@ -3,7 +3,7 @@
 
 ![logo](logo.jpg)
 
-## Image
+## 面板显示图像
 
 MicroPython 是一个好的艺术开发载体，你可以用5*5的led矩阵搞个大新闻，MicroPython给你大量控制显示的内容，所以你可以创建各种有趣的效果。
 然后在我们开始项目之前，你需要知道，MicroPython提供内置的很多图片供你使用，比如如果你想显示一个笑脸的话，你可能需要这么做：
@@ -87,5 +87,83 @@ display.show(boat)
 ```python
 boat = Image("05050:05050:05050:99999:09990")
 ```
-## 如何制作一个动画
-### 待补充
+## 如何制作一个简单的动画
+静态图片固然有趣，但是更多的乐趣是让它们动起来，这个是令人兴奋但在 MicroPython 中很容易做到，仅仅是使用图片的列表~！
+加入这里有一些购物清单：
+[Eggs
+Bacon
+Tomatoes]
+然后你需要用一种方式在 python 中表示这些玩意
+```python
+shopping = ["Eggs", "Bacon", "Tomatoes" ]
+```
+这种方式叫list，也就是列表，我简单的创造了一个叫 shopping 的列表，然后它包含了3个元素，Python 知道它是一个列表，因为它有一对括号[]，在列表中的元素被逗号分隔，然后在这个实例中，items包含了三个字符串，“Eggs”."Bacon"以及“Tomatoes”。我们要知道，它们都是字符串对象，因为它们用“”进行分割
+你可以用list在python中储存任何玩意，下面的案例将教会大家如何用列表创建数字。
+然后你需要用一种方式在 python 中表示这些玩意
+```python
+shopping = [2, 3, 5，11 ]
+```
+列表同样存放许多不同类型的变量：
+```
+mixed_up_list = ["hello!", 1.234, Image.HAPPY]
+```
+注意到最后一个元素没有，它是一个Image对象，所以我们可以告诉 MicroPython 去存放一个Image的list，不过在内置的方法中，有已经做好的二个对象。他们叫 Image.ALL_CLOCKS 和  Image.ALL_ARROWS:
+```python
+from microbit import *
+display.show(Image.ALL_CLOCKS, loop=True, delay=100)
+```
+和单张image一样，我们使用display.show 让它在设备上显示，然而，我们告诉 MicroPython 使用 Image.ALL_CLOCKS 这个列表 然后它会理解并按顺序展示这个list所有元素， 我们也可以告诉 MicroPython 保持循环状态，通过 *loop=True*，另外，我们也可以设置这个动画切换图片的时间。通过下面一条代码。`delay=100`
+
+你知道怎么创造一个动画了么，你了解如何避免一直循环下去了么。你可以改变动画的速度了么？如果你理解了，就试一试吧！~
+
+最后让我们创造一个自己的动画list，在这个案例，我们将制作一个小船下沉到底部的动画
+
+```python
+from microbit import *
+
+boat1 = Image("05050:"
+              "05050:"
+              "05050:"
+              "99999:"
+              "09990")
+
+boat2 = Image("00000:"
+              "05050:"
+              "05050:"
+              "05050:"
+              "99999")
+
+boat3 = Image("00000:"
+              "00000:"
+              "05050:"
+              "05050:"
+              "05050")
+
+boat4 = Image("00000:"
+              "00000:"
+              "00000:"
+              "05050:"
+              "05050")
+
+boat5 = Image("00000:"
+              "00000:"
+              "00000:"
+              "00000:"
+              "05050")
+
+boat6 = Image("00000:"
+              "00000:"
+              "00000:"
+              "00000:"
+              "00000")
+
+all_boats = [boat1, boat2, boat3, boat4, boat5, boat6]
+display.show(all_boats, delay=200)
+```
+剩下来的一些页面，我来讲一下代码为何可以工作。
+- 第一步我创造了6个船的image
+- 用一个list存储了他们。
+- 用display去显示这些图片，并设置延迟为200毫秒
+- 当然我并没有设置 loop=True ,所以这首船只会下沉一次。
+
+好了，我们的这一章就到这里，你可以花时间好好消化一下，并且做出自己的美妙的动画吧！goodjob！

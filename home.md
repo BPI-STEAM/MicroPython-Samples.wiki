@@ -46,6 +46,9 @@
 ### 8. [滚动文字](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_scroll_text)
 - 二行代码，深入浅出helloworld
 
+### 9. [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_image)
+- 动画，多么精美绝伦的玩意
+
 - 点击标题进入，仅需阅读一分钟。
 ### 写在最后的话
 

@@ -29,7 +29,7 @@
 
 ### 2. [面板滚动文字](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_scroll_text)
 
-### 3. [面板显示图像]
+### 3. [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_image)
 
 ### 4. [面板按键检测]
 
