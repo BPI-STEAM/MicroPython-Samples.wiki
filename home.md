@@ -48,6 +48,8 @@
 
 ### 9. [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_image)
 - 动画，多么精美绝伦的玩意
+### 10. [面板按键检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
+#### 10.1 [io口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputornot)
 
 - 点击标题进入，仅需阅读一分钟。
 ### 写在最后的话
