@@ -48,8 +48,8 @@
 
 ### 9. [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_image)
 - 动画，多么精美绝伦的玩意
-### 10. [输入输出](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputornot)
--[IO口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputorout)
+### 10. [IO口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputorout)
+-[按键一栏](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
 阅读二篇你将学会输入和输出的基础操作
 - 点击标题进入，仅需阅读十分钟。
 ### 写在最后的话
