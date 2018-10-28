@@ -31,8 +31,8 @@
 
 ### 3. [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_image)
 
-### 4. [面板按键检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
-#### 4.5 [io口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputornot)
+### 4. [io口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
+-  [按键](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputornot)
 ### 5. [获取环境温度]
 
 ### 6. [播放MIDI音乐]
