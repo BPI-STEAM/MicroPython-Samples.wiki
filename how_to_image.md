@@ -16,7 +16,7 @@ display.show(Image.HAPPY)
 
 - 通过先前的章节，我想你应该知道了第一行的用途，那么第二行就是指通过了 display 模块来显示内置的 Image 图片，我们展示的这个笑脸图案其实只是 Image 的一部分，而它的名字叫做 Happy，并且我们要通过 show 并将它放置在括弧内，以使得它显示出来，所以写成 `display.show(Image.HAPPY)`，动手试试吧。
 
-![png](howtoimage/emoj.jpg)
+![](how_to_image/emoj.jpg)
 
 ### 内置的图片列表如下
 
@@ -88,7 +88,7 @@ boat = Image("05050:"
 display.show(boat)
 ```
 
-![png](how_to_image/emoj2.jpg)
+![](how_to_image/emoj2.jpg)
 
 - (运行时，你应该可以看到一张这样的图片！！)
 
@@ -181,12 +181,12 @@ boat6 = Image("00000:"
               "00000")
 
 all_boats = [boat1, boat2, boat3, boat4, boat5, boat6]
-display.show(all_boats, delay=200)
+display.show(all_boats, delay=500, loop=True)
 ```
 
 ### 运行效果
 
-![png](how_to_image/running.gif)
+![](how_to_image/running.gif)
 
 ### 写在最后的话
 
