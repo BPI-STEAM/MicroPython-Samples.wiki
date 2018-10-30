@@ -186,7 +186,7 @@ display.show(all_boats, delay=200)
 
 ### 运行效果
 
-![png](how_to_image/running.jpg)
+![png](how_to_image/running.gif)
 
 ### 写在最后的话
 
