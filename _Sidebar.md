@@ -32,7 +32,9 @@
 ### 3. [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_image)
 
 ### 4. [IO口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputorout)
--  [按键](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
+
+- [按键](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
+
 ### 5. [获取环境温度]
 
 ### 6. [播放MIDI音乐]
@@ -49,15 +51,16 @@
 
 ## 应用，尝试一下？
 
-### 1. 爬取城市天气
+### 1. [爬取城市天气]
 
-### 2. 自定义的骰子
+### 2. [自定义的骰子]
 
-### 3. 水滴平衡模拟
+### 3. [水滴平衡模拟]
 
 ## 进阶，不来一下？
 
-### 1. [启动无线模式]
+### 1. [启动无线模式](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_wifi)
+
 
 ### 2. [无线连接板子]
 
