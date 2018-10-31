@@ -31,7 +31,7 @@
 
 ### 3. [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_image)
 
-### 4. [io口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputorout)
+### 4. [IO口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputorout)
 -  [按键](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
 ### 5. [获取环境温度]
 
