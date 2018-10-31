@@ -3,9 +3,9 @@
 
 ![logo](logo.jpg)
 
-## 启动无线模式
+## 无线编程模式
 
-### 1. 连接 WIFI 热点
+### 板子连接 WIFI 热点
 
 - 固件上电后，在面板 LED 灯滚动完毕后，默认就会尝试联网，你可以注意到，如果这时候被工具或人为的 Ctrl + C 停止后，将不会进行联网操作，需要使用以下代码
 
@@ -63,7 +63,7 @@ wifi.try_connect()
   - 确认配网过程中 REPL 输出的信息与图示相近
   - 确认 WIFI 射频 是 2.4Ghz（重要）
 
-##### 2. 手动联网模式
+#### 2. 手动联网模式
 
 - 当你出现以上配网失败的时候，且找不到任何解决办法，你可以使用直接的联网流程，即手动输入 WIFI 名称和密码。
 
@@ -81,11 +81,11 @@ wifi.try_connect()
 
 - 你也可以直接在 `repl` 中输入 'wifi.smartcoinfig()'， 来手动启动配网模式，而不是使用开机时的按键触发。
 
-#### 2. 无线使用REPL
+### 板子无线使用 REPL
 
 - 注意，使用前确保允许应用通过网络防火墙，且电脑与板子连接处于同一网络下（同一个WIFI下）。
 
-- 在这之前先进入 `repl` 输入 `import webrepl_setup ` 启动网络配置流程。
+- 在这之前先进入 `repl` 输入`import webrepl_setup`启动网络配置流程。
 
 - 根据步骤依次为（e、1234、y）
 
@@ -105,6 +105,10 @@ wifi.try_connect()
   - 连接远端无响应，提示`WebREPL Remote IP Does not respond`，分析的情况是一种可能是与板子不同属一个网络，另一种可能是各种软件或硬件防火墙挡住了。
   - 连接密码错误，提示`WebREPL Password Error`，重新输入密码即可，也许你连到别人的板子去了呢。
   - 出现问题时的操作，假设连不上，先用有线进去按 Ctrl + D 软复位核对连接，接着退出来换成无线连接。![error_webrepl](how_to_wifi/error_webrepl.png)
+
+- 提示：关于如何使用 Pycharm Mpfshell 插件的无线连接，只需要在设备路径（comx）的地方设置 `ws:192.168.10.185,1234` 即可。
+
+- ![webrepl_pycharm](how_to_wifi/webrepl_pycharm.png)
 
 ### 写在最后的话
 
