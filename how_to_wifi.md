@@ -14,9 +14,11 @@ import wifi # booy.py default enable
 wifi.try_connect()
 ```
 
-- 效果如下图，默认 boot.py 里会默认调用 `import wifi`，所以你也可以直接在 REPL 中调用 `wifi.try_connect()`。![try_connect](how_to_wifi/try_connect.png)
+- 效果如下图，默认 boot.py 里会默认调用 `import wifi`，所以你也可以直接在 REPL 中调用 `wifi.try_connect()`。
 
-- 在默认的联网模式下，如果从来没有配网过，板子最初会自动连接 WIFI 名称 ` webduino.io ` 密码 ` webduino ` 的 WIFI 热点。
+- ![try_connect](how_to_wifi/try_connect.png)
+
+- 在默认的联网模式下，如果从来没有配网过，板子最初会自动连接 WIFI 名称 `webduino.io` 密码 `webduino` 的 WIFI 热点。
 
 - 如果附近没有该热点，将会输出`no AP found`，而我的环境里提前准备了这个热点，因此会得到一个IP地址`192.168.10.185`（如图），否则将会反复输出连接存在的问题（这并不会影响你的输入和输出），如果不希望它继续连接网络，可以手动输入`wifi.close()`停止 WIFI 连接。
 
@@ -104,7 +106,8 @@ wifi.try_connect()
 
   - 连接远端无响应，提示`WebREPL Remote IP Does not respond`，分析的情况是一种可能是与板子不同属一个网络，另一种可能是各种软件或硬件防火墙挡住了。
   - 连接密码错误，提示`WebREPL Password Error`，重新输入密码即可，也许你连到别人的板子去了呢。
-  - 出现问题时的操作，假设连不上，先用有线进去按 Ctrl + D 软复位核对连接，接着退出来换成无线连接。![error_webrepl](how_to_wifi/error_webrepl.png)
+  - 出现问题时的操作，假设连不上，先用有线进去按 Ctrl + D 软复位核对连接，接着退出来换成无线连接。
+  - ![error_webrepl](how_to_wifi/error_webrepl.png)
 
 - 提示：关于如何使用 Pycharm Mpfshell 插件的无线连接，只需要在设备路径（comx）的地方设置 `ws:192.168.10.185,1234` 即可。
 
