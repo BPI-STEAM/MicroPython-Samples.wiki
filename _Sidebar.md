@@ -31,7 +31,7 @@
 
 ### 3. [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_image)
 
-### 4. [面板IO口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputorout)
+### 4. [底部IO口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputorout)
 
 ### 5. [面板按键检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
 
