@@ -1,0 +1,34 @@
+
+# Document
+
+![logo](logo.jpg)
+
+
+我们接下来要使用一个简单的外设，压电式蜂鸣器。我们将把它和输出绑定在一起！
+![message](io/Bleeps.png)
+这个设备会高音发出哔哔声，你需要将蜂鸣器连接到电路中，这个时候你需要将设备的接口0和GND用上！
+![message](io/pin.png)
+当然拉，蜂鸣器正极接0号接口，负极接Gnd
+然后是代码，下面的代码可以使蜂鸣器发声
+
+```python
+from microbit import *
+
+pin0.write_digital(1)
+
+```
+
+这非常有意思，嗯唔，但是我们要它停下来啊，不然耳朵都要被这个吱吱的声音弄炸掉，那我们怎么做？让我们改进下我们的代码~
+
+```python
+from microbit import *
+
+while True:
+    pin0.write_digital(1)
+    sleep(20)
+    pin0.write_digital(0)
+    sleep(480)
+```
+
+你看出代码的区别的么？记注要想打开电路世界的大门，就得知道，0是关闭 Off ，1是打开 On。
+这段代码的作用大概是在发出20毫秒beep的声音，然后停止480毫秒，再次进入while结构的死循环体中，也就是每隔500毫秒哔一下子，这样我们就得到一个简单的节拍器拉！ -->
