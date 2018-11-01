@@ -27,23 +27,23 @@
 
 （以 MicroBit 为基础）
 
-### 2. [面板滚动文字](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_scroll_text)
+### 1. [面板滚动文字](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_scroll_text)
 
-### 3. [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_image)
+### 2. [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_image)
 
-### 4. [底部IO口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputorout)
+### 3. [底部IO口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputorout)
 
-### 5. [面板按键检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
+### 4. [面板按键检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
 
-### 6. [获取环境温度]
+### 5. [获取环境温度]
 
-### 7. [播放MIDI音乐]
+### 6. [播放MIDI音乐]
 
-### 8. [检测手势操作]
+### 7. [检测手势操作]
 
-### 9. [做一个指南针]
+### 8. [做一个指南针]
 
-### 10. [自由定义手势*]
+### 9. [自由定义手势*]
 
 ## 基础，学习一下？
 
