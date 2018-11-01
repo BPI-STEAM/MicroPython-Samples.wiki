@@ -13,7 +13,7 @@ IO 在计算机中指Input/Output,也就是输入和输出，简称 IO 口。
 
 - 如果你把金手指接上底座，那么其他更小的蓝白线条相间的引脚（pin）也就能够被用上了，这在第一章的硬件介绍的时候，是有特别指出的，忘了可以查看[认识 BPI:bit](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_Introduction)。
 
-- 每一块开发板的接口 在 micro:bit 中被叫 pinN 对象，其中 N 代表接口的数值，所以 0 号接口也就叫做 pin0 对象，如果你在之后觉得这并不好用，可以通过 import machine 的 Pin 重新定义自己喜欢的引脚名称。
+- 在这个 microbit 的模块中，将板子的接口定义为 pinN 对象，其中 N 代表接口的数值，所以 0 号接口也就叫做 pin0 对象，如果你在之后觉得这并不好用，可以通过 import machine 的 Pin 重新定义自己喜欢的引脚名称。
 
 这些对象每个都有不同的 方法 ，这些方法取决于这些pin能做什么！
 
