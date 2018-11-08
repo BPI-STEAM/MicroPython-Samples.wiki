@@ -5,9 +5,9 @@
 
 ## 使用 Pycharm 编程
 
-### 1. 安装 Python 3.6 
+### 1. 安装 Python 3.7 
 
-- 获取 [Python ](https://www.python.org/downloads/) 最新版本（3.6 +)
+- 获取 [Python ](https://www.python.org/downloads/) 最新版本（3.7, 11/08/2018)
 - 使用 windows 系统 [点此下载](https://www.python.org/ftp/python/3.7.0/python-3.7.0.exe ) 
 - 安装界面设置如下![](Pycharm/02.png)
 - 此时系统已经拥有了Python。
