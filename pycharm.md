@@ -14,8 +14,8 @@
 
 ### 2. 安装 Pycharm 社区版
 
-- 获取 [Pycharm ](https://www.python.org/downloads/) 最新版本（2018.3 +)
-- 使用 windows 系统 [点此下载](https://download.jetbrains.8686c.com/python/Pycharm-community-2018.2.3.exe ) (community版免费使用)
+- 获取 [Pycharm ](https://www.jetbrains.com/pycharm/) 
+- 使用 windows 系统 [点此下载 2018-2.4 版本](https://download.jetbrains.com/python/pycharm-community-2018.2.4.exe) (community版免费使用)
 - 重要的提示一，Windows系统下程序安装和项目必须在系统盘下（路径保持一致）
 - 重要的提示二，Linux 系统如果出现串口连接不上，须核对串口是否对一般用户有权限，如果不确定，请核对这条指令`usermod -a -G dialout Username && sudo reboot`，Username 是指你的用户名，不是 Username 。
 - 安装完成打开即可，按默认的设置一路进入到以下界面即可。
