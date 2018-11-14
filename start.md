@@ -1,7 +1,21 @@
 
 ## BPI:bit 趣味应用教程
 
-- 此处将在不远的一周里上线，以兼容 microbit 为例。
+### 8. [滚动文字](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_scroll_text)
+
+- 二行代码，深入浅出helloworld
+
+### 9. [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_image)
+
+- 动画，多么精美绝伦的玩意
+
+### 10. [IO口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputorout)
+
+- [按键一栏](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
+
+阅读二篇你将学会输入和输出的基础操作
+
+- 点击标题进入，仅需阅读十分钟。
 
 ### 请按以下顺序依次浏览趣味应用教程。
 
