@@ -44,14 +44,21 @@
 - 点击标题进入，仅需阅读六分钟。
 
 ### 8. [滚动文字](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_scroll_text)
+
 - 二行代码，深入浅出helloworld
 
 ### 9. [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_image)
+
 - 动画，多么精美绝伦的玩意
+
 ### 10. [IO口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputorout)
+
 -[按键一栏](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
+
 阅读二篇你将学会输入和输出的基础操作
+
 - 点击标题进入，仅需阅读十分钟。
+
 ### 写在最后的话
 
 至此，你已经掌握了许多简单的使用方法，但这样的你还只是“知其然而不知其所以然”，因此你需要静下来，好好体会一些基础知识的学习，才能做到知其所以然者也。
