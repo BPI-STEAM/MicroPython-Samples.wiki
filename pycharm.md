@@ -1,8 +1,6 @@
 
 # Document
 
-![logo](logo.jpg)
-
 ## 使用 Pycharm 编程
 
 ### 1. 安装 Python 3.7 
@@ -98,3 +96,5 @@
 - ![Pycharm09](Pycharm/27.png)
 - 常见失败如下图，和 mpfshell 是一样的，因为底层一样。
 - ![Pycharm13](Pycharm/28.png)
+
+![logo](logo.jpg)

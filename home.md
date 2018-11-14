@@ -1,8 +1,6 @@
 
 # Document
 
-![logo](logo.jpg)
-
 ## BPI:bit 轻松上手教程
 
 ### 请按以下顺序依次浏览上手教程。
@@ -50,3 +48,5 @@
 点击底部工具栏 回到标题 查看右侧的 导航栏，了解更多内容吧。
 
 或进入这里[趣味、编程、专业的世界（持续建设中）](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/start)。
+
+![logo](logo.jpg)

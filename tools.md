@@ -1,8 +1,6 @@
 
 # Document
 
-![logo](logo.jpg)
-
 # **BpiBit MicroPython**
 
 ## **各类工具使用方法**
@@ -252,3 +250,5 @@
 &emsp;&emsp;Windows随意，而Linux下不建议用gedit，推荐使用网页在线编辑的软固件。
 &emsp;&emsp;但凡编写代码文件保存时卡死了，多数是文件管理工具没有缓存导致的，这时候你需要将代码文件带到外边编辑并保存，然后再移动回文件夹中覆盖文件。
 &emsp;&emsp;反正我提供的在线编辑器没有这种问题XD。
+
+![logo](logo.jpg)

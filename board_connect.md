@@ -1,8 +1,6 @@
 
 # Document
 
-![logo](logo.jpg)
-
 ## 有线连接板子
 
 ### 1. 连接板子
@@ -43,3 +41,5 @@
 ### 5. 其他系统
 
 - 至此板子连接成功，可以进入下一章节[尝试烧写板子](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_flash)了，如果是 Linux 或 Mac 系统就需要你自行搜索问题解决了，但大体都差不多的。
+
+![logo](logo.jpg)

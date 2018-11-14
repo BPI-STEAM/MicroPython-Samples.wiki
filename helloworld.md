@@ -1,8 +1,6 @@
 
 # Document
 
-![logo](logo.jpg)
-
 ## Hello, World!
 
 **Hello World**是一个最著名的程序。对每一位程序员来说，这个程序几乎是每一门编程语言中的第一个示例程序。实际上，这个程序的功能只是告知计算机显示Hello World这句话。传统意义上，程序员一般用这个程序测试一种新的系统或编程语言。对程序员来说，看到这两个单词显示在电脑屏幕上，往往表示他们的代码已经能够编译、装载以及正常运行了，这个输出结果就是为了证明这一点，因此以下说明以此为例。 
@@ -111,3 +109,5 @@ repl 的常用命令：
 ### 3. 使用 PyCharm 编程
 
 使用方法在这里[Pycharm IDE 中 使用 Mpfshell 插件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/pycharm)
+
+![logo](logo.jpg)

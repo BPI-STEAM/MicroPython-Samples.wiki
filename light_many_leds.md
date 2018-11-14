@@ -1,8 +1,6 @@
 
 # Document
 
-![logo](logo.jpg)
-
 ## 点亮各种LED
 
 如果说 Hello World 对软件程序员来说是一种宗教般的编程开始，那么对在硬件程序员的人来说，Blink Led，亦如此，所有的硬件编程都是从点亮一盏灯开始的。
@@ -105,3 +103,5 @@
    - ![pixel](light_many_leds/pixel.png)
 
 ## 至此，快速上手教程已经结束，从下方的工具栏回到主页或是阅读右侧的资料，学习更多基础、进阶、应用等。
+
+![logo](logo.jpg)

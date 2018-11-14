@@ -1,8 +1,6 @@
 
 # Document
 
-![logo](logo.jpg)
-
 ## 获取开发套件
 
 ### 1. 认识项目
@@ -34,3 +32,5 @@
 - ![list](get_developmentkit/list.png)
 - 点击蓝色字体即可下载文件，在这个项目里，开发套件工具都是按需下载的，所以需要什么工具的时候，文档开头会提及所需材料。
 - 你可以回到开头重新了解一下或进入下一章节[有线连接板子](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_connect)。
+
+![logo](logo.jpg)
