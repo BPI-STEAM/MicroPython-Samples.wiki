@@ -53,7 +53,7 @@
 
 ### 10. [IO口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_inputorout)
 
--[按键一栏](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
+- [按键一栏](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
 
 阅读二篇你将学会输入和输出的基础操作
 
