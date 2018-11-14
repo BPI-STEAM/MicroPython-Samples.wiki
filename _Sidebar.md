@@ -46,7 +46,7 @@
 
 ### 9. [自由定义手势*]
 
-### 10.[随机数](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_random)
+### 10. [随机数](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_random)
 
 ## 基础，学习一下？
 
