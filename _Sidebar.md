@@ -41,7 +41,8 @@
 
 ### 7. [检测手势操作]
 
-### 8. [做一个指南针]
+### 8. [做一个指南针](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_compass)
+
 
 ### 9. [自由定义手势*]
 
