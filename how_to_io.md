@@ -1,8 +1,6 @@
 
 # Document
 
-![logo](logo.jpg)
-
 ## 如何控制板子的输入输出！
 
 IO 在计算机中指Input/Output,也就是输入和输出，简称 IO 口。
