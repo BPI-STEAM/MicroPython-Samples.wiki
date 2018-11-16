@@ -35,11 +35,11 @@ display.scroll("Hello, World!")
 - 这个也不难理解，就是告诉microPython 使用display命令去滚动string的“helloworld”字符号，这个display是在microbit中的一个模块，代表设备物理上的显示，显示的内容在引号之中。
 - 现在直接copy这些代码到你的编辑器并且烧录到你的设备中，你可以改变字符信息么？试一试吧！
 
-## 实测效果
+#### 实测效果
 
 ![red](how_to_scroll_text/scroll.gif)
 
-## 字符颜色
+### 字符颜色
 
 - 相比于microbit，bpibit的led面板采用的是可编程的RGB灯(ws2812)
 
@@ -61,7 +61,7 @@ Purple = [2, 0, 2]
 
 分别是黑（灯熄灭）、红、橙、黄、绿、蓝、靛、紫。有了这几种基本的颜色就可以来修改我们的字体颜色了。
 
-- 示例代码
+### 示例代码
 
 ``` python
 
