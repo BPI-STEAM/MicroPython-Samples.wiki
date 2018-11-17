@@ -17,3 +17,6 @@ while True:
     print(temp)
     display.show(str(temp))
 ```
+
+## 实测效果
+
