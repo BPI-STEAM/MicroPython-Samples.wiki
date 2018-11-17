@@ -35,18 +35,19 @@
 
 ### 4. [面板按键检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
 
-### 5. [获取板子温度]
+### 5. [获取板子温度](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_temperature)
 
 ### 6. [播放MIDI音乐](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_sound)
 
-### 7. [检测手势操作]
+### 7. [光敏手势检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_light)
 
-### 8. [做一个指南针](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_compass)
+### 8. [板子姿态检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_accelerometer)
 
+### 9. [做一个指南针](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_compass)
 
-### 9. [自由定义手势*]
+### 10. [自由定义手势*](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_gesture)
 
-### 10. [随机数](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_random)
+### 11. [随机数生成器](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_random)
 
 ## 基础，学习一下？
 
