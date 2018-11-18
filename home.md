@@ -49,4 +49,4 @@
 
 或进入这里[趣味、编程、专业的世界（持续建设中）](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/start)。
 
-![logo](logo.jpg)
+![logo](./logo.jpg)
