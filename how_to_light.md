@@ -66,6 +66,7 @@ while True:
 - get_gesture()方法如果检测到向左的动作就会返回'right'，如果是向左的动作就会返回'left'。
 
 - 我们用手扫过两个光敏传感器，它就能检测到动作并返回结果。我们用手来回在板子上面扫过的执行的结果如下图所示
+
   ![sensor](how_to_light/message1.png)
 
 ### 注意
