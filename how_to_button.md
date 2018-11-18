@@ -64,4 +64,4 @@ while True:
 
 此时可以按下按键 A 显示我们之前学习到的 Image ，这便是所谓的学以致用了。
 
-![logo](logo.jpg)
+![logo](./logo.jpg)

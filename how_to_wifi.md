@@ -1,5 +1,6 @@
-
 # Document
+
+![](./head.jpg)
 
 ## 无线编程模式
 
@@ -115,4 +116,4 @@ wifi.try_connect()
 
 - 这些操作都是 mpfshell 里执行的，如果你使用了 Pycharm 的方式编程，你也同样可以在 mpfshell tools 工具中进行操作，我相信你应该都会操作的，如果有觉得不清楚的地方，你可以试着提交一个 issue 。
 
-![logo](logo.jpg)
+![logo](./logo.jpg)

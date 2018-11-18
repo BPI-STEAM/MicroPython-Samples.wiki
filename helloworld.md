@@ -1,5 +1,6 @@
-
 # Document
+
+![](./head.jpg)
 
 ## Hello, World!
 
@@ -110,4 +111,4 @@ repl 的常用命令：
 
 使用方法在这里[Pycharm IDE 中 使用 Mpfshell 插件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/pycharm)
 
-![logo](logo.jpg)
+![logo](./logo.jpg)

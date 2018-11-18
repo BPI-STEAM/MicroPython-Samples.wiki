@@ -1,4 +1,6 @@
-# **BpiBit MicroPython**
+# Document
+
+![](./head.jpg)
 
 ## **开发指南**
 
@@ -94,4 +96,4 @@ print("hello bpibit!")
    - ###### 如何用Python爬取网络数据
    - ###### 如何用Python自动登陆网站
    
-![logo](logo.jpg)
+![logo](./logo.jpg)

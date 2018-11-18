@@ -1,5 +1,6 @@
-
 # Document
+
+![](./head.jpg)
 
 ## 音乐
 
@@ -125,4 +126,4 @@ while True:
 
 别忘了直接去看视频感受感受喔~！[点击视频（规划中）]()
 
-![logo](logo.jpg)
+![logo](./logo.jpg)

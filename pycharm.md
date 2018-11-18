@@ -1,5 +1,6 @@
-
 # Document
+
+![](./head.jpg)
 
 ## 使用 Pycharm 编程
 
@@ -97,4 +98,4 @@
 - 常见失败如下图，和 mpfshell 是一样的，因为底层一样。
 - ![Pycharm13](Pycharm/28.png)
 
-![logo](logo.jpg)
+![logo](./logo.jpg)
