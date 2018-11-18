@@ -1,3 +1,6 @@
+# Document
+
+![](./head.jpg)
 
 ## BPI:bit 趣味应用教程
 
@@ -57,4 +60,4 @@
 
 ### 请按以下顺序依次浏览应用开发教程。
 
-![logo](logo.jpg)
+![logo](./logo.jpg)

@@ -1,5 +1,6 @@
-
 # Document
+
+![](./head.jpg)
 
 ## BPI:bit 轻松上手教程
 

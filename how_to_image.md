@@ -1,5 +1,6 @@
-
 # Document
+
+![](./head.jpg)
 
 ## 面板显示图像
 
@@ -197,4 +198,4 @@ display.show(all_boats, delay=500, loop=True)
 
 好了，我们的这一章就到这里，你可以花时间好好消化一下，并且做出自己的美妙的动画吧！goodjob！
 
-![logo](logo.jpg)
+![logo](./logo.jpg)
