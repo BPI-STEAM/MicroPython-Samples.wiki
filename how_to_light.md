@@ -1,7 +1,7 @@
 
 # Document
 
-![](./head.jpg)
+![1](./head.jpg)
 
 ## 光敏及手势检测
 
@@ -51,13 +51,19 @@ while True:
 
 ```python
 import light
+from display import*
 ts = light.Gesture()
-t=0
+display = Display()
+t = 0
 while True:
     res = ts.get_gesture()
     if res != None:
-        t=t+1
-        print(res,t)
+        t = t+1
+        print(res, t)
+        if res == 'right':
+            display.show(Image.ARROW_E)
+        else:
+            display.show(Image.ARROW_W)
 
 ```
 
@@ -70,6 +76,10 @@ while True:
 - 我们用手扫过两个光敏传感器，它就能检测到动作并返回结果。我们用手来回在板子上面扫过的执行的结果如下图所示
 
   ![sensor](how_to_light/message1.png)
+
+#### 实际效果
+
+- ![light](how_to_light/light.gif)
 
 #### 注意
 
