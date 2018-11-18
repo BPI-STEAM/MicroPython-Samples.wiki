@@ -24,6 +24,7 @@ while True:
 ## 实测效果
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - led面板显示的内容
   ![tem](how_to_temperature/tem.gif)
 - print打印出来的数据
@@ -33,6 +34,9 @@ while True:
   ![tem1](how_to_temperature/tem1.jpg)
   
 
+=======
+![logo](./logo.jpg)
+>>>>>>> 3c1d7c2b6228085a04c6ab96e2ab8edc07a20c3b
 =======
 ![logo](./logo.jpg)
 >>>>>>> 3c1d7c2b6228085a04c6ab96e2ab8edc07a20c3b
