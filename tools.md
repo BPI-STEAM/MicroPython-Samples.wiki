@@ -15,15 +15,15 @@
 #### Windows
 &emsp;&emsp;连接成功如图，在设备管理器中可以看到此时串口驱动正常且为COM3，所以我们只需要用相关的串口调试助手获取数据即可。
 
-- &emsp;&emsp;![WinCheckCom](Tools/WinCheckCom.png)
+- &emsp;&emsp;![WinCheckCom](tools/WinCheckCom.png)
 
 &emsp;&emsp;现在打开本目录下提供的工具 WinCom 文件夹，打开压缩包后直接双击打开 COMdbg.exe ，将出现如下界面，如果出现打不开的情况请更换其他类似串口调试助手。
 
-- &emsp;&emsp;![WinReadCom](Tools/WinReadCom.png)
+- &emsp;&emsp;![WinReadCom](tools/WinReadCom.png)
 
 &emsp;&emsp;点击 COM3 的下拉列表的检测会获得其他串口，确保和看到的串口一致即可，接着点击打开后，就会如下图出现数据，前面存在一段乱码是不影响的，主要是看后面输出的信息，如下图所示。
 
-- &emsp;&emsp;![WinOpenCom](Tools/WinOpenCom.png)
+- &emsp;&emsp;![WinOpenCom](tools/WinOpenCom.png)
 
 &emsp;&emsp;这样，你就学会了如何使用串口调试助手了，是不是很简单？
 
@@ -33,7 +33,7 @@
 
 &emsp;&emsp;打开的命令默认为 ` sudo minicom -D /dev/ttyUSB0 `，开启后效果如下图。
 
-- &emsp;&emsp;![LinuxMinicom](Tools/LinuxMinicom.png)
+- &emsp;&emsp;![LinuxMinicom](tools/LinuxMinicom.png)
 
 #### Mac
 
@@ -49,29 +49,29 @@
 
 &emsp;&emsp;注意，当处于配网模式的时候，此时面板上的 BpiBit 中 t 上的 LED（18） 将会亮起！
 
-- &emsp;&emsp;![SmartConfigDefault](Tools/SmartConfigDefault.png)
+- &emsp;&emsp;![SmartConfigDefault](tools/SmartConfigDefault.png)
 
 &emsp;&emsp;这时候我们可以从口袋里掏出手机，点上一曲普通的Disco，不是，emmm.....你应该可以下载安装并打开我提供的 Android 软件（SmartConfig.apk Or EspTouch.apk），没有安卓机？抱歉，这个，要不你从我这里拿一台去吧，用完快递回来给我就可以了。
 
 &emsp;&emsp;用我酷炫的 Redmi NOTE4X 打开 SmartConfig.apk 软件的截图如下，可以看到，我现在所在的 WIFI 名称，接着我要填入 WiFI 的密码。
 
-- &emsp;&emsp;![SmartConfigReady](Tools/SmartConfigReady.png)
+- &emsp;&emsp;![SmartConfigReady](tools/SmartConfigReady.png)
 
 &emsp;&emsp;确定没问题了就点上唯一可以点的按钮（CONFIRM），手机的软件将会出现如下等待画面。
 
-- &emsp;&emsp;![SmartConfigStart](Tools/SmartConfigStart.png)
+- &emsp;&emsp;![SmartConfigStart](tools/SmartConfigStart.png)
 
 &emsp;&emsp;接着串口会输出如下信息。
 
-- &emsp;&emsp;![SmartConfigRunnig](Tools/SmartConfigRunnig.png)
+- &emsp;&emsp;![SmartConfigRunnig](tools/SmartConfigRunnig.png)
 
 &emsp;&emsp;成功连接的情况下，串口输出如下图所示的信息`[WIFI AP+STA] ESP32 IP: XXX.XXX.XXX.XXX !`。
 
-- &emsp;&emsp;![SmartConfigFinlish](Tools/SmartConfigFinlish.png)
+- &emsp;&emsp;![SmartConfigFinlish](tools/SmartConfigFinlish.png)
 
 &emsp;&emsp;而手机软件也会告诉你板子现在的 IP 地址。
 
-- &emsp;&emsp;![SmartConfigResult](Tools/SmartConfigResult.png)
+- &emsp;&emsp;![SmartConfigResult](tools/SmartConfigResult.png)
 
 &emsp;&emsp;现在你就知道了板子的IP了，然后开始访问它吧。
 
@@ -151,7 +151,7 @@
 
 &emsp;&emsp;效果如图，板子将提供一个磁盘空间供用户使用，可以直接在内部编辑
 
-- ![FinishWinRclone](Tools/FinishWinRclone.png)
+- ![FinishWinRclone](tools/FinishWinRclone.png)
 
 &emsp;&emsp;注意：关了控制台的话，该磁盘会直接移除，编辑器可能会提示代码已丢失（删除），但是它还存在板子内部的。
 
@@ -161,43 +161,43 @@
 
 &emsp;&emsp;设置界面如图
 
-- ![SetCarotDAV](Tools/SetCarotDAV.png)
+- ![SetCarotDAV](tools/SetCarotDAV.png)
 
 &emsp;&emsp;它功能相对较弱，只能上传和下载文件。
 
 &emsp;&emsp;以 WebDrive 为例，打开软件界面如下。
 
-- &emsp;&emsp;![WinWebDriveDefault](Tools/WinWebDriveDefault.png)
+- &emsp;&emsp;![WinWebDriveDefault](tools/WinWebDriveDefault.png)
 
 &emsp;&emsp;点击 New 新建一个连接，如下图，选择 WebDAV HTTP。
 
-- &emsp;&emsp;![WinWebDriveSelect](Tools/WinWebDriveSelect.png)
+- &emsp;&emsp;![WinWebDriveSelect](tools/WinWebDriveSelect.png)
 
 &emsp;&emsp;输入板子的IP，点击下一步，直到完成并保存。
 
-- &emsp;&emsp;![WinWebDriveSetIP](Tools/WinWebDriveSetIP.png)
+- &emsp;&emsp;![WinWebDriveSetIP](tools/WinWebDriveSetIP.png)
 
 &emsp;&emsp;接着会回到主界面。
 
-- &emsp;&emsp;![WinWebDriveStart](Tools/WinWebDriveStart.png)
+- &emsp;&emsp;![WinWebDriveStart](tools/WinWebDriveStart.png)
 
 &emsp;&emsp;鼠标双击出现的IP地址，等待连接成功后会直接弹出文件夹。
 
-- &emsp;&emsp;![WinWebDriveFinlish](Tools/WinWebDriveFinlish.png)
+- &emsp;&emsp;![WinWebDriveFinlish](tools/WinWebDriveFinlish.png)
 
 &emsp;&emsp;然后你就可以开始编程啦。
 
 &emsp;&emsp;以 [MountainDuck](https://mountainduck.io)为例，打开软件界面如下。
 
-- &emsp;&emsp;![WinWebDavDefault](Tools/WinWebDavDefault.png)
+- &emsp;&emsp;![WinWebDavDefault](tools/WinWebDavDefault.png)
 
 &emsp;&emsp;由于我们板子的 WebDAV 是使用HTTP协议且允许匿名进行访问，也就是无用户认证，所以需要修改如下图。
 
-- &emsp;&emsp;![WinWebDavSetting](Tools/WinWebDavSetting.png)
+- &emsp;&emsp;![WinWebDavSetting](tools/WinWebDavSetting.png)
 
 &emsp;&emsp;选择 WebDAV(HTTP) 项后填入我们板子的IP，其中的 Anonymous 指匿名，可有可无不影响，可以按下 Connect 尝试连接，成功了会弹出文件夹，如果不成功就会弹出 Try Again ，重试它直到成功即可。（如果你还没开始编程的情况下）
 
-- &emsp;&emsp;![WinWebDavFinlish](Tools/WinWebDavFinlish.png)
+- &emsp;&emsp;![WinWebDavFinlish](tools/WinWebDavFinlish.png)
 
 &emsp;&emsp;然后你又可以开始编程啦。
 
@@ -205,23 +205,23 @@
 
 &emsp;&emsp;以 WebDrive 为例，打开软件界面后点击右上角第二个菜单按键，出现界面如下。
 
-- &emsp;&emsp;![AndroidWebDAV](Tools/AndroidWebDAV.png)
+- &emsp;&emsp;![AndroidWebDAV](tools/AndroidWebDAV.png)
 
 &emsp;&emsp;新建一个连接，点击 Add Site，如下图，选择 WebDAV 。
 
-- &emsp;&emsp;![AndroidWebDAVSelect](Tools/AndroidWebDAVSelect.png)
+- &emsp;&emsp;![AndroidWebDAVSelect](tools/AndroidWebDAVSelect.png)
 
 &emsp;&emsp;输入自定义的名称，和板子的IP与任意用户密码（比如 1 和 1），点击 Save 保存。
 
-- &emsp;&emsp;![AndroidWebDAVSetting](Tools/AndroidWebDAVSetting.png)
+- &emsp;&emsp;![AndroidWebDAVSetting](tools/AndroidWebDAVSetting.png)
 
 &emsp;&emsp;接着会回到主界面。
 
-- &emsp;&emsp;![AndroidWebDAVFinlish](Tools/AndroidWebDAVFinlish.png)
+- &emsp;&emsp;![AndroidWebDAVFinlish](tools/AndroidWebDAVFinlish.png)
 
 &emsp;&emsp;点击刚才添加的 BpiBit，等待连接成功后会直接进入文件夹，就可以看到内部的代码文件了。
 
-- &emsp;&emsp;![AndroidWebDAVResult](Tools/AndroidWebDAVResult.png)
+- &emsp;&emsp;![AndroidWebDAVResult](tools/AndroidWebDAVResult.png)
 
 &emsp;&emsp;然后你又又可以开始编程啦。
 
@@ -229,7 +229,7 @@
 
 &emsp;&emsp;我使用的是 Lubuntu 17 系统（基本和 Ubuntu 一致），在默认提供的 PCManFM 文件管理器中直接输入 dav://192.168.1.14/ 就可以了，dav:// 意思是使用 WebDAV HTTP 访问 IP 地址，访问结果如下图。
 
-- &emsp;&emsp;![LinuxWebDAVResult](Tools/LinuxWebDAVResult.png)
+- &emsp;&emsp;![LinuxWebDAVResult](tools/LinuxWebDAVResult.png)
 
 &emsp;&emsp;推荐使用 VsCode 进行编程，Vim 和 Emacs 也都不错，注意不要使用Gedit，保存时会卡死的，这种情况只能从外部拖入文件到其中覆盖保存。
 

@@ -2,75 +2,75 @@
 
 ![](./head.jpg)
 
-## 使用 Pycharm 编程
+## 使用 pycharm 编程
 
 ### 1. 安装 Python 3.7 
 
 - 获取 [Python ](https://www.python.org/downloads/) 最新版本（3.7, 11/08/2018)
 - 使用 windows 系统 [点此下载](https://www.python.org/ftp/python/3.7.0/python-3.7.0.exe ) 
-- 安装界面设置如下![](Pycharm/02.png)
+- 安装界面设置如下![](pycharm/02.png)
 - 此时系统已经拥有了Python。
 
-### 2. 安装 Pycharm 社区版
+### 2. 安装 pycharm 社区版
 
-- 获取 [Pycharm ](https://www.jetbrains.com/pycharm/) 
+- 获取 [pycharm ](https://www.jetbrains.com/pycharm/) 
 - 使用 windows 系统 [点此下载 2018-2.3 版本](https://download.jetbrains.com/python/pycharm-community-2018.2.3.exe) (community版免费使用)
 - 重要的提示一，Windows系统下程序安装和项目必须在系统盘下（路径保持一致）
 - 重要的提示二，Linux 系统如果出现串口连接不上，须核对串口是否对一般用户有权限，如果不确定，请核对这条指令`usermod -a -G dialout Username && sudo reboot`，Username 是指你的用户名，不是 Username 。
 - 安装完成打开即可，按默认的设置一路进入到以下界面即可。
-- ![](Pycharm/03.png)
+- ![](pycharm/03.png)
 
 ### 3. 新建一个项目
 
 - 点击 Create New Project 弹出以下界面。
-- ![](Pycharm/05.png)
+- ![](pycharm/05.png)
 - 如果没有安装Python则是以下界面
-- ![](Pycharm/04.png)
+- ![](pycharm/04.png)
 - 最后可以看到项目已经建立完成。
-- ![](Pycharm/06.png)
-- 更多方法可以参考 [Pycharm]( http://www.jetbrains.com/help/Pycharm/meet-Pycharm.html) 的官方文档
+- ![](pycharm/06.png)
+- 更多方法可以参考 [pycharm]( http://www.jetbrains.com/help/pycharm/meet-pycharm.html) 的官方文档
 
 ### 4. 安装 MicroPython 插件
 
 - 在 [release](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases) 目录下存放着 [intellij-micropython-1.1.0.zip]() 插件文件，关于该插件的资料在 [官方介绍](http://plugins.jetbrains.com/plugin/9777-micropython)  和 [官方GIT](https://github.com/vlasovskikh/intellij-micropython) 
-- 下载好 `intellij-micropython-1.1.0` 插件，放在你知道的地方，进入 JetBrains Pycharm Community Edition 的 File -> Settings -> plugins -> Install plugins from disk
-- ![](Pycharm/07.png)
-- ![](Pycharm/08.png)
+- 下载好 `intellij-micropython-1.1.0` 插件，放在你知道的地方，进入 JetBrains pycharm Community Edition 的 File -> Settings -> plugins -> Install plugins from disk
+- ![](pycharm/07.png)
+- ![](pycharm/08.png)
 - 提示：我提供的这个插件是修改过底层的接口版本，并且还未接入到官方商店，所以仍和原版的插件同名，因此 IDE 提示插件需要升级或是其他修复的时候，会被替换回原版，遇到这种情况的时候，忽视了就好，之后更换插件名重新发布了就可以在商店里直接联网下载获得。
-- ![](Pycharm/09.png)
+- ![](pycharm/09.png)
 - 最新的修改：现在已经提供最新的 [intellij-mpfshell-1.1.1.zip]()，与上面指定版本的区别是清理的不必要的信息显示，连接更稳定，同样适用 esp8266 ，并计划未来上线商店。
 
 ### 5. 运行一个文件
 
 - 安装好插件后，在项目中启动它。
-- ![](Pycharm/10.png)
+- ![](pycharm/10.png)
 - 你可以在设置里搜索 `MicroPython`得到以上页面。
-- ![](Pycharm/11.png)
+- ![](pycharm/11.png)
 - 现在启动它，依次点开如图设置，Enable MicroPython support。 
-- ![](Pycharm/12.png)
+- ![](pycharm/12.png)
 - 选择 ESP8266 （ESP32）配置设备类型，再点击 Detect 可以自动判断你连接的板子的路径（或名称），此时的 Detect 一定会失败，因为关键的依赖还没安装。
-- ![](Pycharm/13.png)
+- ![](pycharm/13.png)
 - 当出现自动识别串口失败，则需要你自己填入自己板子的串口名称（包括路径），或是其他连接参数，比如 ：ws:192.168.1.1,1234，这和 `mpfshell` 的 open 是一样的。
-- ![](Pycharm/14.png)
+- ![](pycharm/14.png)
 - 此时已经设定好板子的连接参数了，现在可以在 untitled 处右键新建一个 python 文件，第一次使用的时候，务必创建一个文件来触发安装依赖，安装完成后才能使用 自动识别串口 和 其他工具（菜单项中的 Tools）。
-- ![](Pycharm/15.png)
+- ![](pycharm/15.png)
 - 在右侧代码编辑框中写入一句`print(helloworld!)`。
-- ![](Pycharm/16.png)
+- ![](pycharm/16.png)
 - 第一次使用的时候，会提示你需要安装依赖项，因此点击消息的 Install requirements 即可在后台自动下载安装。
-- ![](Pycharm/17.png)
+- ![](pycharm/17.png)
 - 耐心等待一会就可以了。
-- ![](Pycharm/18.png)
+- ![](pycharm/18.png)
 - 安装完成会提示。
-- ![](Pycharm/19.png)
+- ![](pycharm/19.png)
 - 现在我们可以运行 main.py 文件了，在编辑框的任意地方右键显示菜单选取 Run 'Flash main.py'，即可自动生成运行文件配置并在板子中运行。
-- ![](Pycharm/20.png)
+- ![](pycharm/20.png)
 - 可以看到运行结果如下
-- ![](Pycharm/21.png)
+- ![](pycharm/21.png)
 
 ### 6. 直接使用 Mpfshell 
 
  - 在Tools -> MicroPython 中可以使用 REPL 和 Mpfshell 的快捷功能。
- - ![](Pycharm/22.png)
+ - ![](pycharm/22.png)
 
 ### 7. 功能详细说明
 
@@ -86,16 +86,16 @@
 - **以下信息可能已经过时，仅供参考。**
 - 过去的提示：目前的运行操作出现失败重试即可，偶尔会发生，尤其是在 main.py 函数中，因为 main.py 上电会自动执行，影响了连接判断，所以可以用其他文件来执行，彼此间没有什么区别。
 - 准备一个项目，并添加一个文件，如图。
-- ![Pycharm03](Pycharm/23.png)
+- ![pycharm03](pycharm/23.png)
 - 先配置一下当前的文件，如图操作即可。
-- ![Pycharm03](Pycharm/24.png)
+- ![pycharm03](pycharm/24.png)
 - 设置一下 Name 和 Path 就可以了。
-- ![Pycharm11](Pycharm/25.png)
+- ![pycharm11](pycharm/25.png)
 - 选择配置的设备，然后点击一下绿三角形就运行了，红色方块表示停止运行，失败了重试即可。
-- ![Pycharm12](Pycharm/26.png)
+- ![pycharm12](pycharm/26.png)
 - 运行效果如下
-- ![Pycharm09](Pycharm/27.png)
+- ![pycharm09](pycharm/27.png)
 - 常见失败如下图，和 mpfshell 是一样的，因为底层一样。
-- ![Pycharm13](Pycharm/28.png)
+- ![pycharm13](pycharm/28.png)
 
 ![logo](./logo.jpg)
