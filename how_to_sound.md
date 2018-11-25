@@ -1,6 +1,6 @@
 # Document
 
-![](./head.jpg)
+![head](./head.jpg)
 
 ## 音乐
 
@@ -113,7 +113,7 @@ while True:
     for freq in range(880, 1760, 16):
         music.pitch(freq, 6)
     for freq in range(1760, 880, -16):
-        music.pitch(freq, 6)	
+        music.pitch(freq, 6)
 ```
 
 稍微注意了，music.pitch 方法是使用它的实例，它需要一个频率，440的频率相当于一场用来调音的音乐会a的频率。
@@ -124,6 +124,54 @@ while True:
 
 好的，讲到这里，这一章也就结束了，望你能够学有所成！！！
 
-别忘了直接去看视频感受感受喔~！[点击视频（规划中）]()
+别忘了直接去看视频感受感受喔~  [点击视频（规划中）]()
+
+### 连接你的音响
+
+- 大家在使用板子播放音乐的时候有没有发现声音有点小呢，在这里我向大家介绍如何把板子连接到音响，用音响来播放音乐，如下图所示
+
+![music](how_to_sound/music.jpg)
+
+- P0口连接音频线的左声道或者右声道，GND 连接音频线的GND
+  
+![5](how_to_sound/5.png)
+
+### 获取乐谱
+  
+- 第一次接触这种音乐的格式不懂乐理的同学可能就有点懵了。那有没有一种可以快速获取乐谱的方法呢？有网友专门制作了一个转换工具，可以自动生成音频格式的数据。那就让我们来试试用这个工具生成板子可以播放的音乐数据吧。
+
+- 这个工具由 [fizban99](https://github.com/fizban99) 制作。 https://github.com/fizban99/microbit_rttl
+
+- 转换的工作是一个excel的文件来实现的，我们首先下载这个excel文件，[点击下载](https://github.com/fizban99/microbit_rttl/raw/master/rtttl2microbit.xlsm)
+
+- 我们有了转换的工具了，接下来就需要下载音乐源文件了,点击下面连接进行下载
+  [Zip file of Mixed Tunes 1 (450 tunes)](http://www.picaxe.com/downloads/rtttl.zip)
+  [Zip file of Mixed Tunes 2 (375 tunes)](http://www.picaxe.com/downloads/rtttl2.zip)
+  [Zip file of Mixed Tunes 3 (10,000 tunes)](http://www.picaxe.com/downloads/rtttl3.zip)
+  [Zip file of TV Theme Tunes (50 tunes)](http://www.picaxe.com/downloads/rtttl_tv.zip)
+  [Zip file of Christmas Tunes (70 tunes)](http://www.picaxe.com/downloads/rtttl_xmas.zip)
+
+- 把下载的音乐源文件都解压，所有准备工作做好之后，打开我们之前下载的excel文件，你会见到像下面的界面
+
+![1](how_to_sound/1.png)
+
+- 点击Open RTTTL tune file ，它会自动弹出文件管理器，找到我们刚才解压的文件中的其中一个，选中要转换的音乐文件后，点击打开
+
+![3](how_to_sound/3.png)
+
+- 完成上面的步骤后我们就完成了转换的工作，点击 play 可以播放音乐文件， 注意：这里的 Copy code 是使用不了的复制出来的是乱码，所以我们直接复制红框中的内容就好了
+
+![4](how_to_sound/4.png)
+
+- 复制转换出来的代码,就可以让板子播放音乐了
+
+```python
+import music
+music.set_tempo(ticks=16, bpm=45)
+tune = ['D#6', 'D#', 'D#:2', 'F', 'G', 'G#', 'G#', 'G', 'F', 'F:6',
+        'D:2', 'D', 'D', 'D', 'D#','F', 'G', 'G', 'F', 'D#', 'D#:6',
+        'D#:2', 'D#', 'D#', 'D#', 'F', 'G', 'G#', 'G#', 'G', 'F', 'F:4']
+music.play(tune)
+```
 
 ![logo](./logo.jpg)
