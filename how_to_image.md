@@ -1,6 +1,6 @@
 # Document
 
-![](./head.jpg)
+![head](./head.jpg)
 
 ## 面板显示图像
 
@@ -15,7 +15,7 @@ display.show(Image.HAPPY)
 
 - 通过先前的章节，我想你应该知道了第一行的用途，那么第二行就是指通过了 display 模块来显示内置的 Image 图片，我们展示的这个笑脸图案其实只是 Image 的一部分，而它的名字叫做 Happy，并且我们要通过 show 并将它放置在括弧内，以使得它显示出来，所以写成 `display.show(Image.HAPPY)`，动手试试吧。
 
-![](how_to_image/emoj.jpg)
+![emoj](how_to_image/emoj.jpg)
 
 ### 内置的图片列表如下
 
@@ -87,7 +87,7 @@ boat = Image("05050:"
 display.show(boat)
 ```
 
-![](how_to_image/emoj2.jpg)
+![emoj2](how_to_image/emoj2.jpg)
 
 - (运行时，你应该可以看到一张这样的图片！！)
 
@@ -185,7 +185,33 @@ display.show(all_boats, delay=500, loop=True)
 
 ### 运行效果
 
-![](how_to_image/running.gif)
+![running](how_to_image/running.gif)
+
+### 修改图片的颜色
+
+- 我们在前面的章节 [面板滚动文字](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_scroll_text)中修改字符了显示的颜色，那么怎么修改图片的显示颜色？让我们接着往下面看。
+
+```python
+from microbit import *
+from display import *
+display.show(Image.ALL_CLOCKS, color=Blue, loop=True, delay=100)
+```
+
+- 我们这里还是利用上面那个例子，通过简单的修改来改变它的颜色。我们可以看到与前面代码示例最大的不同就是在 show() 函数中添加了 color=Blue 。 这段代码要添加到Image的后面，也就是 show() 的第二个参数的位置。此时显示的颜色已经被我们修改了。
+
+- ![blue](how_to_image/blue.gif)
+
+- 在前面的章节了也讲过了，我们如果要使用内置的颜色就要导入 display 模块，我们这里使用了内置的颜色Blue，所以在一开始就通过 from display import *  导入display模块。
+
+- 当然，如果内置的几种颜色不符合要求怎么办呢？ 同样可以参考我们上一章节中讲到的内容，我们可以自定义一个颜色。
+
+```python
+from microbit import *
+mycolor = [3, 1, 1]
+display.show(Image.ALL_CLOCKS, color=mycolor, loop=True, delay=500)
+```
+
+- ![mycolor](how_to_image/mycolor.gif)
 
 ### 写在最后的话
 
