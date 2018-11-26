@@ -145,11 +145,11 @@ while True:
 - 转换的工作是一个excel的文件来实现的，我们首先下载这个excel文件，[点击下载](https://github.com/fizban99/microbit_rttl/raw/master/rtttl2microbit.xlsm)
 
 - 我们有了转换的工具了，接下来就需要下载音乐源文件了,点击下面连接进行下载
-  [Zip file of Mixed Tunes 1 (450 tunes)](http://www.picaxe.com/downloads/rtttl.zip)
-  [Zip file of Mixed Tunes 2 (375 tunes)](http://www.picaxe.com/downloads/rtttl2.zip)
-  [Zip file of Mixed Tunes 3 (10,000 tunes)](http://www.picaxe.com/downloads/rtttl3.zip)
-  [Zip file of TV Theme Tunes (50 tunes)](http://www.picaxe.com/downloads/rtttl_tv.zip)
-  [Zip file of Christmas Tunes (70 tunes)](http://www.picaxe.com/downloads/rtttl_xmas.zip)
+- [Zip file of Mixed Tunes 1 (450 tunes)](http://www.picaxe.com/downloads/rtttl.zip)
+- [Zip file of Mixed Tunes 2 (375 tunes)](http://www.picaxe.com/downloads/rtttl2.zip)
+- [Zip file of Mixed Tunes 3 (10,000 tunes)](http://www.picaxe.com/downloads/rtttl3.zip)
+- [Zip file of TV Theme Tunes (50 tunes)](http://www.picaxe.com/downloads/rtttl_tv.zip)
+- [Zip file of Christmas Tunes (70 tunes)](http://www.picaxe.com/downloads/rtttl_xmas.zip)
 
 - 把下载的音乐源文件都解压，所有准备工作做好之后，打开我们之前下载的excel文件，你会见到像下面的界面
 
