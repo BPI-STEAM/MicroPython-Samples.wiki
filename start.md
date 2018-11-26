@@ -14,7 +14,7 @@
 
 ### 3. [底部IO口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_io)
 
-- 如果你想它拥有肉体的话，板子就是大脑，而你需要外接其他手脚等肢体！
+- 如果你想为它创造肉体的话，那么板子就是大脑，而你需要外接其他手脚等肢体！
 
 ### 4. [面板按键检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
 
@@ -38,7 +38,7 @@
 
 ### 9. [做一个指南针](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_compass)
 
-- 今天出门了，这里怎么似曾相识，难度我好像迷路了？哦不，现在的方向在哪？
+- 今天出门了，这里怎么似曾相识，难道我好像迷路了？哦不，现在的方向在哪？
 
 ### 10. [自由定义手势*](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_gesture)
 

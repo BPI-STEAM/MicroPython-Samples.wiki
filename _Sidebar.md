@@ -59,13 +59,13 @@
 
 ### 1. [进入无线模式](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_wifi)
 
-### 2. [无线编程支持]
+### 2. [认识无线编程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/what_is_wireless)
 
-### 3. [远程控制板子]
+### 3. [无线运行程序]
 
-### 4. [搭建基础网站]
+### 4. [FTP 文件管理]
 
-### 5. [在线代码编程]
+### 5. [WebDAV 搭建网站]
 
 ### 6. [网络爬虫示例]
 
@@ -83,7 +83,7 @@
 
 ## 笔记，陶冶一下？
 
-### 1. MicroPython 移植笔记
+### 1. [MicroPython 移植笔记](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/micropython_transplant)
 
 ### 2. WebDAV 移植笔记
 
