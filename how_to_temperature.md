@@ -25,11 +25,14 @@ while True:
 
 - led面板显示的内容
   
-  ![tem](how_to_temperature/tem.gif)
+- ![tem](how_to_temperature/tem.gif)
+
 - print打印出来的数据
-  ![tem2](how_to_temperature/tem2.png)
+
+- ![tem2](how_to_temperature/tem2.png)
 
 - 温度枪实测的温度
-  ![tem1](how_to_temperature/tem1.jpg)
+
+- ![tem1](how_to_temperature/tem1.jpg)
   
-  ![logo](./logo.jpg)
+- ![logo](./logo.jpg)
