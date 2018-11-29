@@ -16,7 +16,7 @@
 
 - 双击打开 ![src](espblocks/src.png)，等待一会，它正在释放资源。
 
-- 如果没有连接板子，将会弹出 Connect 搜索板子的提示，当然你也可以另外点击 Connect 弹出该窗口。
+- 不管有没有连接板子，都会弹出一次 Connect 搜索板子的提示，当然你也可以另外点击 Connect 弹出该窗口。
 
 - ![index](espblocks/index.png)
 
