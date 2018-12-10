@@ -52,6 +52,8 @@ while True:
 
 ### 趣味游戏
 
+- 基于先前的基础运用，我们可以做出一个趣味游戏，代码在下方连接，底下也有对应的实测动图，可能要加载一会，有些庞大。
+
 - [平衡球代码（适用于 1.4 版）](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/blob/master/11.app/balance_ball.py)
 
 - ![balance_ball](how_to_accelerometer/balance_ball.gif)
