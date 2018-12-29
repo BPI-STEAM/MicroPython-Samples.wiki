@@ -51,6 +51,8 @@
 
 ### 11. [随机数生成器](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_random)
 
+### 12. [S2m Scratch2](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_s2m)
+
 ## 基础，学习一下？
 
 ### 1. [实现基础算法]
