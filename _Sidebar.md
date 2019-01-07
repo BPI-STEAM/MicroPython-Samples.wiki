@@ -55,7 +55,7 @@
 
 ## 基础，学习一下？
 
-### 1. [实现基础算法]
+### 1. [实现基础算法](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/base_algorithm)
 
 ## 进阶，不来一下？
 
@@ -77,7 +77,7 @@
 
 ## 应用，尝试一下？
 
-### 1. [爬取城市天气]
+### 1. [爬取城市天气](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_drag_weather.md)
 
 ### 2. [自定义的骰子]
 
