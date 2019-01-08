@@ -77,7 +77,7 @@
 
 ## 应用，尝试一下？
 
-### 1. [爬取城市天气](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_drag_weather.md)
+### 1. [爬取城市天气](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_drag-weather)
 
 ### 2. [自定义的骰子]
 
