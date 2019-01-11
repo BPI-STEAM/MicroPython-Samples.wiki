@@ -75,6 +75,8 @@
 
 ### 8. [控制智能家居]
 
+### 8. [MQTT通信应用]
+
 ## 应用，尝试一下？
 
 ### 1. [爬取城市天气](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_drag-weather)
