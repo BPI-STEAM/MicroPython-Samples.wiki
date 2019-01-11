@@ -85,7 +85,7 @@
 
 ### 8. [控制智能家居]
 
-### 8. [MQTT通信应用](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_mqtt)
+### 9. [MQTT通信应用](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_mqtt)
 
 ## 应用，尝试一下？
 
