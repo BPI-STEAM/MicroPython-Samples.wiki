@@ -1,6 +1,16 @@
 
 # 目录
 
+### 技术问答 QQ 群
+
+了解一下空壳群
+
+- 66208777X
+
+共同划水研发群
+
+- 892523077
+
 ## 板子，认识一下？
 
 ### 1. [认识 BPI:bit](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_Introduction)
