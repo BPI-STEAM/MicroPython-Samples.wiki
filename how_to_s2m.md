@@ -65,7 +65,7 @@
 
 安装完成后，在 shell 中输入 s2m 即可，它会自动查找串口并打开服务，所以你应该确保硬件已经连入后启动服务即可。
 
-由于每个人的 Scratch2 的安装可能不一样，所以我建议直接拿 Scratch2 项目回来直接打开即可，下载的 [s2m-bpi-bit.sb2](https://raw.githubusercontent.com/junhuanchen/s2m/master/s2m/scratch_files/projects/s2m-bpi-bit.sb2) 工程项目[在此](https://github.com/junhuanchen/s2m/blob/master/s2m/scratch_files/projects/s2m-bpi-bit.sb)（也就是在 s2m 的目录下）。
+由于每个人的 Scratch2 的安装可能不一样，所以我建议直接拿 Scratch2 项目回来直接打开即可，下载的 [s2m-bpi-bit.sb2](https://raw.githubusercontent.com/junhuanchen/s2m/master/s2m/scratch_files/projects/s2m-bpi-bit.sb2) 工程项目[在此](https://github.com/junhuanchen/s2m/tree/master/s2m/scratch_files/projects)（也就是在 s2m 的目录下）。
 
 接着使用 Scratch2 加载该项目文件即可，当看到顶栏此时为绿色的点即可得知 s2m 已经正常工作，并且也连上了硬件得到数据，此时你就可以在 Scratch2 使用 bpibit 来编程学习啦，如果你有其他想要的功能，也可以很轻松的添加进去，只需要右键用压缩包打开项目文件，编辑 project.json 中的内容即可添加更多积木，对应的功能则需要对应修改 s2m 和 s2mb 的源码。
 
