@@ -20,13 +20,42 @@
 
 在那之前，你需要先安装 Scratch2 即可。
 
-## 在 Linux 上安装
 
-### 硬件准备前提
+## 硬件准备前提
 
 先学会如何烧写程序，到此一看，然后烧写这个固件 [s2mb_firmware.bin](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/Firmware1230)，注意改名成 firmware.bin ，否则会识别不到硬件。
 
 烧写后不需要拔掉硬件，硬件至此已经准备完成。
+
+## 在 Windows 上安装
+
+### 先安装 Scratch2 
+
+访问 [Scratch 2.0 editor](https://scratch.mit.edu/download/scratch2)，先安装 Adobe AIR，再安装 Scratch Offline Editor 即可。
+
+![](how_to_s2m/install.png)
+
+### 再使用 Scratch2 打开 [s2m-bpi-bit.sb2](https://raw.githubusercontent.com/junhuanchen/s2m/master/s2m/scratch_files/projects/s2m-bpi-bit.sb2) 文件
+
+![](how_to_s2m/open_project.png)
+
+### 此时可以看到更多积木了
+
+![](how_to_s2m/more.png)
+
+红色的点表示设备没有连接上，此时需要下载 [s2mb release](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/Firmware1230) 页面的[s2m-windows.exe](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/download/Firmware1230/s2m-windows.exe) 软件，此时确定固件已经烧写了提供的[s2mb_firmware.bin](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/download/Firmware1230/s2mb_firmware.bin)固件，具体烧写教程可以看前面所提及 硬件准备前提 的内容。
+
+### 确认它已经工作
+
+现在打开 s2m-windows.exe 将会看到绿灯已经亮起，开始使用它吧。
+
+![](how_to_s2m/running.png)
+
+如果你没有插入硬件，它会产生对应的提示。
+
+![](how_to_s2m/error.png)
+
+## 在 Linux 上安装
 
 ### 软件准备前提
 
@@ -41,9 +70,5 @@
 接着使用 Scratch2 加载该项目文件即可，当看到顶栏此时为绿色的点即可得知 s2m 已经正常工作，并且也连上了硬件得到数据，此时你就可以在 Scratch2 使用 bpibit 来编程学习啦，如果你有其他想要的功能，也可以很轻松的添加进去，只需要右键用压缩包打开项目文件，编辑 project.json 中的内容即可添加更多积木，对应的功能则需要对应修改 s2m 和 s2mb 的源码。
 
 ![](how_to_s2m/try_use.png)
-
-## 在 Windows 上安装
-
-同上，后续跟进。
 
 ![logo](./logo.jpg)
