@@ -18,8 +18,7 @@
 
 ![](how_to_s2m/bpibit_s2m.gif)
 
-在那之前，你需要先安装 Scratch2 即可。
-
+而这些东西，你只需要简单看下方的教程即可实现。
 
 ## 硬件准备前提
 
@@ -47,7 +46,7 @@
 
 ### 确认它已经工作
 
-现在打开 s2m-windows.exe 将会看到绿灯已经亮起，开始使用它吧。
+现在打开 [s2m-windows.exe](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/download/Firmware1230/s2m-windows.exe) 将会看到绿灯已经亮起，开始使用它吧。
 
 ![](how_to_s2m/running.png)
 
