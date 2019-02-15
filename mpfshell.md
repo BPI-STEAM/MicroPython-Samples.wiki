@@ -6,7 +6,7 @@
 
 由于本章涉及的内容不适合图示说明，所以均已表格或文字说明。
 
-
+在 python3.5 以上使用命令 `pip install git+https://github.com/junhuanchen/mpfshell` 即可安装，接着输入 `mpfshell` 即可打开运行。
 
 ##### 0. 了解不同的支持版本
 
