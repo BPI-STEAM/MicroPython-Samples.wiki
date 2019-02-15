@@ -8,6 +8,8 @@
 
 在 python3.5 以上使用命令 `pip install git+https://github.com/junhuanchen/mpfshell` 即可安装，接着输入 `mpfshell` 即可打开运行。
 
+![](./mpfshell_install.png)
+
 ##### 0. 了解不同的支持版本
 
 | 系统类型 | 系统版本         | 运行情况 | 注意事项            |
