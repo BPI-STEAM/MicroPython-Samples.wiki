@@ -22,7 +22,7 @@
 
 ## 硬件准备前提
 
-先学会如何烧写程序，[到此一看](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/s2mb)，然后烧写这个固件 [s2mb_firmware.bin](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/download/s2mb/s2mb_firmware.bin)，注意改名成 firmware.bin ，否则会识别不到硬件。
+先学会如何烧写程序，[到此一看](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_flash)，然后烧写这个固件 [s2mb_firmware.bin](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/download/s2mb/s2mb_firmware.bin)，注意改名成 firmware.bin ，否则会识别不到硬件。
 
 烧写后不需要拔掉硬件，硬件至此已经准备完成。
 
