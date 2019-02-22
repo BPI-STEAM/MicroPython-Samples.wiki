@@ -65,6 +65,8 @@
 
 ### 13. [Codelab Scratch3](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_codelab)
 
+### 14. [Webduino Blockly](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_webduino)
+
 ## 基础，学习一下？
 
 ### 1. [实现基础算法](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/base_algorithm)
