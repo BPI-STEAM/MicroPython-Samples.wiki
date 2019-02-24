@@ -44,7 +44,7 @@
 | repl(e)      | 进入 python 的 repl 控制接口                                 | 可以直接执行python代码。                             |                                                              |
 | exec (e)     | 输入 Python 代码，例如`exec print('hello')`                  | 返回print('hello')的运行结果 hello                   | 只能执行一行 python 代码。括号为简写。                       |
 | execfile(ef) | 执行板子中存在的python文件，例如`execfile main.py`           | 执行 main.py 的效果                                  | 括号为简写。                                              |
-| lexecfile(ef) | 执行程序下存在的python文件，例如`lexecfile main.py`           | 执行 main.py 的效果                                  | 括号为简写，会进入repl模式。                                              |
+| lexecfile(ef) | 执行程序下存在的python文件，例如`lexecfile main.py`           | 执行 main.py 的效果                                  | 括号为简写，与 runfile 不同的是会进入repl模式，所以支持input操作。                                              |
 | runfile(rf)  | 结合了 put 和 execfile 命令                                  |                                                      | 括号为简写。                                                 |
 | cd           | 输入 指定板子里的目录，例如 `cd /`                           | 修改程序访问板子的所处目录                           | 以 `/` 开头的linux路径，尽量不要改变路径，除非你十分清楚自己在做什么。 |
 | md           | 输入 目录名称                                                | 在板子上新建一个目录                                 | 无                                                           |
