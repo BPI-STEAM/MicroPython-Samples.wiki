@@ -3,13 +3,13 @@
 
 ## 技术问答 QQ 群
 
-### 了解一下空壳群？
+### 了解一下基础群？
 
 - **662087773**
 
 ### 共同划水研发群？
 
-- **892523077**
+- **8*******7**
 
 ## 板子，认识一下？
 
@@ -62,6 +62,10 @@
 ### 11. [随机数生成器](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_random)
 
 ### 12. [S2m Scratch2](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_s2m)
+
+### 13. [Codelab Scratch3](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_codelab)
+
+### 14. [Webduino Blockly](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_webduino)
 
 ## 基础，学习一下？
 

@@ -15,6 +15,7 @@
 
 - 获取 [pycharm ](https://www.jetbrains.com/pycharm/) 
 - 使用 windows 系统 [点此下载 2018-2.3 版本](https://download.jetbrains.com/python/pycharm-community-2018.2.3.exe) (community版免费使用)
+- 提示：2018.3.3 变化太大，先不要用，等我回头编译修复。（2019/01/13）
 - 重要的提示一，Windows系统下程序安装和项目必须在系统盘下（路径保持一致）
 - 重要的提示二，Linux 系统如果出现串口连接不上，须核对串口是否对一般用户有权限，如果不确定，请核对这条指令`usermod -a -G dialout Username && sudo reboot`，Username 是指你的用户名，不是 Username 。
 - 安装完成打开即可，按默认的设置一路进入到以下界面即可。
@@ -33,13 +34,13 @@
 ### 4. 安装 MicroPython 插件
 
 - 注意：现在推荐使用 [intellij-mpfshell-1.1.1.zip]() 插件版本，而不是旧版。
-- 在 [release](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases) 目录下存放着 [intellij-micropython-1.1.0.zip]() 插件文件，关于该插件的资料在 [官方介绍](http://plugins.jetbrains.com/plugin/9777-micropython)  和 [官方GIT](https://github.com/vlasovskikh/intellij-micropython) 
+- 在 [release](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases) 目录下存放着 [intellij-micropython-1.1.0.zip](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/download/Tools/intellij-micropython-1.1.0.zip) 插件文件，关于该插件的资料在 [官方介绍](http://plugins.jetbrains.com/plugin/9777-micropython)  和 [官方GIT](https://github.com/vlasovskikh/intellij-micropython) 
 - 下载好 `intellij-micropython-1.1.0` 插件，放在你知道的地方，进入 JetBrains pycharm Community Edition 的 File -> Settings -> plugins -> Install plugins from disk
 - ![](how_to_pycharm/07.png)
 - ![](how_to_pycharm/08.png)
 - 提示：我提供的这个插件是修改过底层的接口版本，并且还未接入到官方商店，所以仍和原版的插件同名，因此 IDE 提示插件需要升级或是其他修复的时候，会被替换回原版，遇到这种情况的时候，忽视了就好，之后更换插件名重新发布了就可以在商店里直接联网下载获得。
 - ![](how_to_pycharm/09.png)
-- 最新的修改：现在已经提供最新的 [intellij-mpfshell-1.1.1.zip]()，与上面指定版本的区别是清理的不必要的信息显示，连接更稳定，同样适用 esp8266 ，并计划未来上线商店。
+- 最新的修改：现在已经提供最新的 [intellij-mpfshell-1.1.1.zip](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/download/intellij-mpfshell-1.1.1/intellij-mpfshell-1.1.1.zip)，与上面指定版本的区别是清理的不必要的信息显示，连接更稳定，同样适用 esp8266 ，并计划未来上线商店。
 
 ### 5. 运行一个文件
 
