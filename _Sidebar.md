@@ -109,4 +109,4 @@
 
 ### 3. smartconfig 设计演变
 
-### 4. [关于积木的开发思考](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/about_think.md)
+### 4. [关于积木的开发思考](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/about_think)
