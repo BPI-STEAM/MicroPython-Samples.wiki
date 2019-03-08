@@ -6,3 +6,7 @@
 [在线解释器](https://c.runoob.com/compile/9) / [Microbit 在线仿真](https://micropython.top/editor-zh-hans.html#) / [micropython中文社区](http://www.micropython.org.cn/bbs/) / [ESP32 编程指南](https://docs.espressif.com/projects/esp-idf/zh_CN/latest/index.html)
 
 [Python3 Online](http://www.compileonline.com/execute_python3_online.php)
+
+[scratch3 for bpi:bit](https://scratch3.codelab.club)
+
+[adapter for bpi:bit](https://adapter.codelab.club)
