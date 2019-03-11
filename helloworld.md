@@ -9,7 +9,7 @@
 ### 1. 使用 MpfShell 编程
 
 - 温馨提示，往下使用之前，请先烧写 MicroPython 固件。
-- 所需材料，Windows 请到此处[releases](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases) 下载 **Windows-Mpfshell.exe**， 由于软件版本可能会升级变动，所以需要手动选取所需版本下载。
+- 所需材料，Windows 请到此处[Tools](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/Tools) 下载 **Windows-Mpfshell.exe**， 由于软件版本可能会升级变动，所以需要手动选取所需版本下载。
 
 #### 1. 通过 repl 运行程序
 
