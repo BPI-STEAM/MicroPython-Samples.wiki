@@ -8,7 +8,7 @@
 
 ### 1. 获取工具
 
-- 使用 Windows 系统 [点此下载](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/BlocksTools)。
+- 使用 Windows 系统 [点此下载](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/ESPBlocks)。
 
 - 使用 Python 源码 [点此下载](https://github.com/junhuanchen/ESPBlocks)，需自建 Python 依赖环境，此处不赘述。
 
