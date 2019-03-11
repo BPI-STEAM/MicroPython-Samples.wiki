@@ -10,7 +10,7 @@
 
 ### 2. 准备相关工具
 
-- 以 Windwos 为例，你需要到[release](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases)里面选择一个版本，将 AutoErase.exe、AutoFlash.exe、firmware.bin 下载下来放到同一目录即可。
+- 以 Windwos 为例，你需要到[Tools](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/Tools)里面选择一个版本，将 AutoErase.exe、AutoFlash.exe、firmware.bin 下载下来放到同一目录即可。
 
 - 其他平台系统的则需要使用 py 脚本进行烧写，也就是 AutoErase.py 和 AutoFlash.py。
 
