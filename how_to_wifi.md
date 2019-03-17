@@ -25,7 +25,7 @@ wifi.try_connect()
 
 #### 1. 手机配网模式
 
-- 当然，你的 WIFI 热点肯定不是这个，所以你现在可以按住 **A键** 后按下 **复位键** 启动进入配网模式，重新给板子连入其他WIFI，帮助板子连上指定 WIFI，进入`SmartConfig` 的配网模式，LED（18）将会亮起，LED（18）是先前章节点亮过的 LED 灯。
+- 当然，你的 WIFI 热点肯定不是这个，所以你现在可以按住 **复位键** 后在LED滚动过程中按下并松开 **A键** 启动进入配网模式，重新给板子连入其他WIFI，帮助板子连上指定 WIFI，进入`SmartConfig` 的配网模式，LED（18）将会亮起，LED（18）是先前章节点亮过的 LED 灯。
 
 - ![start_config](how_to_wifi/start_config.png)
 
