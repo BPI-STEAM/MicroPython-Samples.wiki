@@ -15,11 +15,10 @@
 from microbit import *
 
 while True:
-    sleep(10000)
     temp = temperature() # get temperature ℃
     print(temp)
     display.scroll(str(temp))
-
+    sleep(10000)
 ```
 
 ## 实测效果
