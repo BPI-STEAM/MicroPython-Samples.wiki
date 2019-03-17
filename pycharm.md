@@ -33,8 +33,8 @@
 
 ### 4. 安装 MicroPython 插件
 
-- 注意：现在推荐使用 [intellij-mpfshell-1.1.1.zip]() 插件版本，而不是旧版。
-- 在 [release](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases) 目录下存放着 [intellij-micropython-1.1.0.zip](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/download/Tools/intellij-micropython-1.1.0.zip) 插件文件，关于该插件的资料在 [官方介绍](http://plugins.jetbrains.com/plugin/9777-micropython)  和 [官方GIT](https://github.com/vlasovskikh/intellij-micropython) 
+- 注意：现在推荐使用 [intellij-mpfshell-1.1.1.zip](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/intellij-mpfshell) 插件版本，而不是旧版。
+- 关于该插件的资料在 [官方介绍](http://plugins.jetbrains.com/plugin/9777-micropython)  和 [官方GIT](https://github.com/vlasovskikh/intellij-micropython) 
 - 下载好 `intellij-micropython-1.1.0` 插件，放在你知道的地方，进入 JetBrains pycharm Community Edition 的 File -> Settings -> plugins -> Install plugins from disk
 - ![](how_to_pycharm/07.png)
 - ![](how_to_pycharm/08.png)
