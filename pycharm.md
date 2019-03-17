@@ -40,7 +40,6 @@
 - ![](how_to_pycharm/08.png)
 - 提示：我提供的这个插件是修改过底层的接口版本，并且还未接入到官方商店，所以仍和原版的插件同名，因此 IDE 提示插件需要升级或是其他修复的时候，会被替换回原版，遇到这种情况的时候，忽视了就好，之后更换插件名重新发布了就可以在商店里直接联网下载获得。
 - ![](how_to_pycharm/09.png)
-- 最新的修改：现在已经提供最新的 [intellij-mpfshell-1.1.1.zip](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/download/intellij-mpfshell-1.1.1/intellij-mpfshell-1.1.1.zip)，与上面指定版本的区别是清理的不必要的信息显示，连接更稳定，同样适用 esp8266 ，并计划未来上线商店。
 
 ### 5. 运行一个文件
 
