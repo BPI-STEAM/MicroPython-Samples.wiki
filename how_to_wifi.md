@@ -37,7 +37,7 @@ wifi.try_connect()
 
 - ![view_com](how_to_wifi/view_com.png)
 
-- 确认进入了配网模式后，此时你需要使用一台安卓手机来安装 [Release](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases)  提供的配网软件
+- 确认进入了配网模式后，此时你需要使用一台安卓手机来安装 [Tools](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/Tools)  提供的配网软件
 
 - ![view_apk](how_to_wifi/view_apk.png)
 
