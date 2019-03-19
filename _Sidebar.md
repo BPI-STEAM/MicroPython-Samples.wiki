@@ -9,6 +9,8 @@
 
 ### 共同划水研发群？
 
+- 开发者受邀可进
+
 - **8*******7**
 
 ## 板子，认识一下？
@@ -65,6 +67,8 @@
 
 ### 13. [Codelab Scratch3](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_codelab)
 
+### 14. [Webduino Blockly](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_webduino)
+
 ## 基础，学习一下？
 
 ### 1. [实现基础算法](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/base_algorithm)
@@ -104,3 +108,5 @@
 ### 2. WebDAV 移植笔记
 
 ### 3. smartconfig 设计演变
+
+### 4. [关于积木的开发思考](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/about_think)

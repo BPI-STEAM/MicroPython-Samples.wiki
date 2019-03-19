@@ -49,7 +49,7 @@ ftptiny.FtpTiny().start()
 
 - ![ftp](what_is_wireless/ftp.png)
 
-### 2. WebDAV HTTP 文件系统服务
+### 2. WebDAV HTTP 文件系统服务（20190312 后固件暂时移除了）
 
 - 使用以下代码即可启动
 

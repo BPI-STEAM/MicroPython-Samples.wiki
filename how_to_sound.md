@@ -118,13 +118,13 @@ music.play(tune)
 music 让你制作非音符的声音，比如下面这里我们就创建了一个警笛声
 
 ``` python
+from microbit import *
 import music
-
 while True:
-    for freq in range(880, 1760, 16):
-        music.pitch(freq, 6)
-    for freq in range(1760, 880, -16):
-        music.pitch(freq, 6)
+    music.pitch(range(880, 1760, 16), 15)
+    sleep(50)
+    music.pitch(range(1760, 880, -16), 15)
+    sleep(50)
 ```
 
 稍微注意了，music.pitch 方法是使用它的实例，它需要一个频率，440的频率相当于一场用来调音的音乐会a的频率。

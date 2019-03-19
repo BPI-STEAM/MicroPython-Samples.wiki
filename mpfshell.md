@@ -6,7 +6,7 @@
 
 由于本章涉及的内容不适合图示说明，所以均已表格或文字说明。
 
-在 python3.5 以上使用命令 `pip install git+https://github.com/junhuanchen/mpfshell` 即可安装，接着输入 `mpfshell` 即可打开运行。
+在 python3.5 以上使用命令 `pip install mpfshell-lite` 即可安装，接着输入 `mpfshell-lite` 即可打开运行。
 
 ![](./mpfshell_install.png)
 
@@ -44,7 +44,7 @@
 | repl(e)      | 进入 python 的 repl 控制接口                                 | 可以直接执行python代码。                             |                                                              |
 | exec (e)     | 输入 Python 代码，例如`exec print('hello')`                  | 返回print('hello')的运行结果 hello                   | 只能执行一行 python 代码。括号为简写。                       |
 | execfile(ef) | 执行板子中存在的python文件，例如`execfile main.py`           | 执行 main.py 的效果                                  | 括号为简写。                                              |
-| lexecfile(ef) | 执行程序下存在的python文件，例如`lexecfile main.py`           | 执行 main.py 的效果                                  | 括号为简写，会进入repl模式。                                              |
+| lexecfile(ef) | 执行程序下存在的python文件，例如`lexecfile main.py`           | 执行 main.py 的效果                                  | 括号为简写，与 runfile 不同的是会进入repl模式，所以支持input操作。                                              |
 | runfile(rf)  | 结合了 put 和 execfile 命令                                  |                                                      | 括号为简写。                                                 |
 | cd           | 输入 指定板子里的目录，例如 `cd /`                           | 修改程序访问板子的所处目录                           | 以 `/` 开头的linux路径，尽量不要改变路径，除非你十分清楚自己在做什么。 |
 | md           | 输入 目录名称                                                | 在板子上新建一个目录                                 | 无                                                           |
@@ -65,6 +65,6 @@
 
 可以得知 它是用来改变 目标板子里的当前文件目录起点，相当于设置板子的文件夹默认路径在什么位置。
 
-提示：连接板子的时候，要特别注意死循环，如果在连接过程中板子存在没有任何延时的死循环，则会影响软件连接板子的成功率，尤其是没有延时的 mian.py 死循环，这会导致上电后将无法连接无线模式，这点需要注意，有线不成功则会进行板子的复位。
+提示：连接板子的时候，要特别注意死循环，如果在连接过程中板子存在没有任何延时的死循环，则会影响软件连接板子的成功率，尤其是没有延时的 mian.py 死循环，这会导致上电后将无法连接无线模式，这点需要注意，不过，有线串口的连接不成功则会进行板子的复位。
 
 ![logo](./logo.jpg)

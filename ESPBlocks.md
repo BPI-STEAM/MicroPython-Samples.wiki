@@ -4,9 +4,11 @@
 
 ## 使用 ESPBlocks 编程
 
+点此观看如何使用的视频教程 [在 bpi:bit 中使用 espblocks blockly（long long ago）](https://www.bilibili.com/video/av45743923)
+
 ### 1. 获取工具
 
-- 使用 Windows 系统 [点此下载](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/BlocksTools)。
+- 使用 Windows 系统 [点此下载](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/ESPBlocks)。
 
 - 使用 Python 源码 [点此下载](https://github.com/junhuanchen/ESPBlocks)，需自建 Python 依赖环境，此处不赘述。
 

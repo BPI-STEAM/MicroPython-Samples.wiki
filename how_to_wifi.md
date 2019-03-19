@@ -24,8 +24,8 @@ wifi.try_connect()
 - ![got_ip](how_to_wifi/got_ip.png)
 
 #### 1. 手机配网模式
-
-- 当然，你的 WIFI 热点肯定不是这个，所以你现在可以按住 **A键** 后按下 **复位键** 启动进入配网模式，重新给板子连入其他WIFI，帮助板子连上指定 WIFI，进入`SmartConfig` 的配网模式，LED（18）将会亮起，LED（18）是先前章节点亮过的 LED 灯。
+等
+- 当然，你的 WIFI 热点肯定不是这个，所以你现在可以按住 **复位键** 后在LED滚动过程中按下并松开 **A键** ，等待滚动结束，自动进入配网模式，重新给板子连入其他WIFI，帮助板子连上指定 WIFI，进入`SmartConfig` 的配网模式，LED（18）将会亮起，LED（18）是先前章节点亮过的 LED 灯。
 
 - ![start_config](how_to_wifi/start_config.png)
 
@@ -37,7 +37,7 @@ wifi.try_connect()
 
 - ![view_com](how_to_wifi/view_com.png)
 
-- 确认进入了配网模式后，此时你需要使用一台安卓手机来安装 [Release](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases)  提供的配网软件
+- 确认进入了配网模式后，此时你需要使用一台安卓手机来安装 [Tools](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/Tools)  提供的配网软件
 
 - ![view_apk](how_to_wifi/view_apk.png)
 
