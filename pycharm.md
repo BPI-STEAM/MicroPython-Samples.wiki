@@ -33,9 +33,8 @@
 
 ### 4. 安装 MicroPython 插件
 
-- 注意：现在推荐使用 [intellij-mpfshell-1.1.1.zip](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/intellij-mpfshell) 插件版本，而不是旧版。
 - 关于该插件的资料在 [官方介绍](http://plugins.jetbrains.com/plugin/9777-micropython)  和 [官方GIT](https://github.com/vlasovskikh/intellij-micropython) 
-- 下载好 `intellij-micropython-1.1.0` 插件，放在你知道的地方，进入 JetBrains pycharm Community Edition 的 File -> Settings -> plugins -> Install plugins from disk
+- 下载好 [intellij-mpfshell-1.1.1.zip](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/intellij-mpfshell)  插件，放在你知道的地方，进入 JetBrains pycharm Community Edition 的 File -> Settings -> plugins -> Install plugins from disk
 - ![](how_to_pycharm/07.png)
 - ![](how_to_pycharm/08.png)
 - 提示：我提供的这个插件是修改过底层的接口版本，并且还未接入到官方商店，所以仍和原版的插件同名，因此 IDE 提示插件需要升级或是其他修复的时候，会被替换回原版，遇到这种情况的时候，忽视了就好，之后更换插件名重新发布了就可以在商店里直接联网下载获得。
@@ -45,9 +44,9 @@
 
 - 安装好插件后，在项目中启动它。
 - ![](how_to_pycharm/10.png)
-- 你可以在设置里搜索 `MicroPython`得到以上页面。
+- 你可以在设置里搜索 `Mpfshell`得到以上页面。
 - ![](how_to_pycharm/11.png)
-- 现在启动它，依次点开如图设置，Enable MicroPython support。 
+- 现在启动它，依次点开如图设置，Enable Mpfshell support。 
 - ![](how_to_pycharm/12.png)
 - 选择 ESP8266 （ESP32）配置设备类型，再点击 Detect 可以自动判断你连接的板子的路径（或名称），此时的 Detect 一定会失败，因为关键的依赖还没安装。
 - ![](how_to_pycharm/13.png)
@@ -70,16 +69,15 @@
 
 ### 6. 直接使用 Mpfshell 
 
- - 在Tools -> MicroPython 中可以使用 REPL 和 Mpfshell 的快捷功能。
+ - 在 Tools -> Mpfshell 中可以使用 REPL 和 Mpfshell 的快捷功能。
  - ![](how_to_pycharm/22.png)
 
 ### 7. 功能详细说明
 
-#### 1. 认识 intellij-micropython 插件
+#### 1. 认识 intellij-mpfshell 插件
 
-- 这个插件版本和官方的不同，是基于我的 mpfshell 改的，也就是说，你只要知道原来的 mpfshell 有什么功能就可以了，它只是把输入命令的操作简化到图形按钮了。
-- 过去的提示：未来将会独立出来或合并回官方，因此现阶段请不用使用商店里的版本。
-- 现在的提示：现在已经同步更新成 intellij-mpfshell 了，这个版本将会延续我的更新。
+- 这个插件 intellij-micropython 版本和官方的不同，是基于我的 mpfshell 改的，也就是说，你只要知道原来的 mpfshell 有什么功能就可以了，它只是把输入命令的操作简化到图形按钮了。
+- 未来将会独立出来或合并回官方，因此现阶段请不用使用商店里的版本。
 
 #### 2. 手动 配置 想要 运行的 文件
 
