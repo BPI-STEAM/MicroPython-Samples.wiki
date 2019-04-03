@@ -15,8 +15,7 @@
 
 - 获取 [pycharm ](https://www.jetbrains.com/pycharm/) 
 - 使用 windows 系统 [点此下载 2019.1 版本](https://download-cf.jetbrains.com/python/pycharm-community-2019.1.exe) (community版免费使用)
-- 重要的提示一，Windows系统下程序安装和项目必须在系统（C）盘下（路径保持一致）
-- 重要的提示二，Linux 系统如果出现串口连接不上，须核对串口是否对一般用户有权限，如果不确定，请核对这条指令`usermod -a -G dialout Username && sudo reboot`，Username 是指你的用户名，不是 Username 。
+- Linux 系统如果出现串口连接不上，须核对串口是否对一般用户有权限，如果不确定，请核对这条指令`usermod -a -G dialout Username && sudo reboot`，Username 是指你的用户名，不是 Username 。
 - 安装完成打开即可，按默认的设置一路进入到以下界面即可。
 - ![](how_to_pycharm/03.png)
 
