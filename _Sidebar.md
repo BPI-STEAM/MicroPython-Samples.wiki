@@ -2,18 +2,6 @@
 # 目录 
 （计划有序的迁移）
 
-## 技术问答 QQ 群
-
-### 了解一下基础群？
-
-- **662087773**
-
-### 共同划水研发群？
-
-- 开发者受邀可进
-
-- **8*******7**
-
 ## 板子，认识一下？
 
 ### 1. [认识 BPI:bit](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_Introduction)
@@ -70,44 +58,14 @@
 
 ### 14. [Webduino Blockly](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_webduino)
 
-## 基础，学习一下？
-
-### 1. [实现基础算法](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/base_algorithm)
-
 ## 进阶，不来一下？
 
 ### 1. [进入无线模式](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_wifi)
 
 ### 2. [认识无线编程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/what_is_wireless)
 
-### 3. [无线运行程序]
-
-### 4. [无线文件管理]
-
-### 5. [建立动态网站]
-
-### 6. [网络爬虫示例]
-
-### 7. [提供网络服务]
-
-### 8. [控制智能家居]
-
 ### 9. [MQTT通信应用](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_mqtt)
 
 ## 应用，尝试一下？
 
 ### 1. [爬取城市天气](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_drag-weather)
-
-### 2. [自定义的骰子]
-
-### 3. [水滴平衡模拟]
-
-## 笔记，陶冶一下？
-
-### 1. [MicroPython 移植笔记](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/micropython_transplant)
-
-### 2. WebDAV 移植笔记
-
-### 3. smartconfig 设计演变
-
-### 4. [关于积木的开发思考](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/about_think)
