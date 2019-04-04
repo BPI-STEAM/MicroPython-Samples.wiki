@@ -14,10 +14,8 @@
 ### 2. 安装 pycharm 社区版
 
 - 获取 [pycharm ](https://www.jetbrains.com/pycharm/) 
-- 使用 windows 系统 [点此下载 2018-2.3 版本](https://download.jetbrains.com/python/pycharm-community-2018.2.3.exe) (community版免费使用)
-- 提示：2018.3.3 变化太大，先不要用，等我回头编译修复。（2019/01/13）
-- 重要的提示一，Windows系统下程序安装和项目必须在系统盘下（路径保持一致）
-- 重要的提示二，Linux 系统如果出现串口连接不上，须核对串口是否对一般用户有权限，如果不确定，请核对这条指令`usermod -a -G dialout Username && sudo reboot`，Username 是指你的用户名，不是 Username 。
+- 使用 windows 系统 [点此下载 2019.1 版本](https://download-cf.jetbrains.com/python/pycharm-community-2019.1.exe) (community版免费使用)
+- Linux 系统如果出现串口连接不上，须核对串口是否对一般用户有权限，如果不确定，请核对这条指令`usermod -a -G dialout Username && sudo reboot`，Username 是指你的用户名，不是 Username 。
 - 安装完成打开即可，按默认的设置一路进入到以下界面即可。
 - ![](how_to_pycharm/03.png)
 
@@ -31,14 +29,13 @@
 - ![](how_to_pycharm/06.png)
 - 更多方法可以参考 [pycharm]( http://www.jetbrains.com/help/pycharm/meet-pycharm.html) 的官方文档
 
-### 4. 安装 MicroPython 插件
+### 4. 安装 intellij-MicroPython 插件
 
-- 注意：现在推荐使用 [intellij-mpfshell-1.1.1.zip](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/intellij-mpfshell) 插件版本，而不是旧版。
 - 关于该插件的资料在 [官方介绍](http://plugins.jetbrains.com/plugin/9777-micropython)  和 [官方GIT](https://github.com/vlasovskikh/intellij-micropython) 
-- 下载好 `intellij-micropython-1.1.0` 插件，放在你知道的地方，进入 JetBrains pycharm Community Edition 的 File -> Settings -> plugins -> Install plugins from disk
+- 下载好 [intellij-mpfshell-1.1.1.zip](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/intellij-mpfshell)  插件，放在你知道的地方，进入 JetBrains pycharm Community Edition 的 File -> Settings -> plugins -> Install plugins from disk
 - ![](how_to_pycharm/07.png)
 - ![](how_to_pycharm/08.png)
-- 提示：我提供的这个插件是修改过底层的接口版本，并且还未接入到官方商店，所以仍和原版的插件同名，因此 IDE 提示插件需要升级或是其他修复的时候，会被替换回原版，遇到这种情况的时候，忽视了就好，之后更换插件名重新发布了就可以在商店里直接联网下载获得。
+- 提示：我提供的这个插件是修改过底层的接口版本，并且还未接入到官方商店，所以仍和原版的插件同名，因此 IDE 提示插件需要升级或是其他修复的时候，会被替换回原版，遇到这种情况的时候，忽视了就好。
 - ![](how_to_pycharm/09.png)
 
 ### 5. 运行一个文件
@@ -70,16 +67,15 @@
 
 ### 6. 直接使用 Mpfshell 
 
- - 在Tools -> MicroPython 中可以使用 REPL 和 Mpfshell 的快捷功能。
+ - 在 Tools -> Run Mpfshell Tools 中可以使用 REPL 和 Mpfshell 的快捷功能。
  - ![](how_to_pycharm/22.png)
 
 ### 7. 功能详细说明
 
 #### 1. 认识 intellij-micropython 插件
 
-- 这个插件版本和官方的不同，是基于我的 mpfshell 改的，也就是说，你只要知道原来的 mpfshell 有什么功能就可以了，它只是把输入命令的操作简化到图形按钮了。
-- 过去的提示：未来将会独立出来或合并回官方，因此现阶段请不用使用商店里的版本。
-- 现在的提示：现在已经同步更新成 intellij-mpfshell 了，这个版本将会延续我的更新。
+- 这个插件 intellij-micropython 版本和官方的底层不同，是基于我的 mpfshell-lite 得到，也就是说，你只要知道原来的 mpfshell-lite 有什么功能就可以了，它只是把输入命令的操作简化到图形按钮了。
+- 未来将会独立出来或合并回官方，因此现阶段请不用使用商店里的版本。
 
 #### 2. 手动 配置 想要 运行的 文件
 
