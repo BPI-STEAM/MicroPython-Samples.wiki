@@ -10,15 +10,13 @@
 
 ### 3. [有线连接板子](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_connect)
 
-### 5. [尝试烧写板子](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_flash)
+### 5. [尝试烧写板子](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_esp_pyflasher)
 
 ### 6. [Hello, World!](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/helloworld)
 
 ### 7. [点亮各种LED](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/light_many_leds)
 
 ## 工具，了解一下？
-
-### 1. [一键自动烧写固件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_esp_pyflasher)
 
 ### 3. [Mpfshell 详细文档](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/mpfshell)
 
