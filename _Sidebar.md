@@ -18,7 +18,7 @@
 
 ## 工具，了解一下？
 
-### 1. [Auto 系列一键烧写](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_flash)
+### 1. [一键自动烧写固件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_esp_pyflasher)
 
 ### 2. [ESPBlocks 初学者专属](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/espblocks)
 
