@@ -2,7 +2,7 @@
 
 ![](./head.jpg)
 
-### 烧写固件使用手册
+## 轻松烧写固件
 
 [先在这里，确定安装了驱动](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_connect)
 
