@@ -19,7 +19,7 @@
 
 ### [插件 Mpfshell 帮助文档](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/mpfshell)
 
-### [使用 Pycharm IDE 来编程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/pycharm)
+### [使用 Pycharm 来编程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/pycharm)
 
 ## 一些有趣的示例
 
