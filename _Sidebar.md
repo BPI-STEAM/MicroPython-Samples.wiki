@@ -49,10 +49,10 @@
 
 ## 无线物联网基础
 
-### [进入无线模式](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_wifi)
+### [WIFI 轻松连](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_wifi)
 
-### [认识无线编程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/what_is_wireless)
+### [一些网络服务](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/what_is_wireless)
 
-### [MQTT通信应用](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_mqtt)
+### [使用 MQTT 通信](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_mqtt)
 
-### 4. [爬取城市天气](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_drag-weather)
+### [联网爬取天气](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_drag-weather)
