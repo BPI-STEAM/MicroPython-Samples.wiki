@@ -1,71 +1,58 @@
 
-# 目录 
-（计划有序的迁移）
+# 目录
 
-## 板子，认识一下？
+## 必看基础知识点
 
-### 1. [认识 BPI:bit](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_Introduction)
+### [认识 BPI:bit](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_Introduction)
 
-### 2. [获取开发套件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/get_developmentkit)
+### [如何获取工具？](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/get_developmentkit)
 
-### 3. [有线连接板子](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_connect)
+### [如何安装驱动？](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_connect)
 
-### 5. [尝试烧写板子](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_flash)
+### [如何烧写固件？](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_esp_pyflasher)
 
-### 6. [Hello, World!](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/helloworld)
+### [输出 hello world](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/helloworld)
 
-### 7. [点亮各种LED](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/light_many_leds)
+### [点亮 各种 LED](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/light_many_leds)
 
-## 工具，了解一下？
+## 工具的详细说明
 
-### 1. [Auto 系列一键烧写](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_flash)
+### [插件 Mpfshell 帮助文档](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/mpfshell)
 
-### 2. [ESPBlocks 初学者专属](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/espblocks)
+### [使用 Pycharm 来编程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/pycharm)
 
-### 3. [Mpfshell 详细文档](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/mpfshell)
+## 一些有趣的示例
 
-### 4. [Pycharm IDE 编程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/pycharm)
+### [面板滚动文字](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_scroll_text)
 
-## 娱乐，体验一下？
+### [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_image)
 
-（以 MicroBit 为基础）
+### [底部IO口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_io)
 
-### 1. [面板滚动文字](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_scroll_text)
+### [面板按键检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
 
-### 2. [面板显示图像](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_image)
+### [获取板子温度](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_temperature)
 
-### 3. [底部IO口控制](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_io)
+### [播放MIDI音乐](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_sound)
 
-### 4. [面板按键检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_button)
+### [光敏手势检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_light)
 
-### 5. [获取板子温度](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_temperature)
+### [板子姿态检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_accelerometer)
 
-### 6. [播放MIDI音乐](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_sound)
+### [做一个指南针](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_compass)
 
-### 7. [光敏手势检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_light)
+### [随机数生成器](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_random)
 
-### 8. [板子姿态检测](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_accelerometer)
+### [S2m Scratch2](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_s2m)
 
-### 9. [做一个指南针](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_compass)
+### [Codelab Scratch3](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_codelab)
 
-### 10. [自由定义手势*](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_gesture)
+## 无线物联网基础
 
-### 11. [随机数生成器](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_random)
+### [WIFI 轻松连](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_wifi)
 
-### 12. [S2m Scratch2](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_s2m)
+### [一些网络服务](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/what_is_wireless)
 
-### 13. [Codelab Scratch3](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_codelab)
+### [使用 MQTT 通信](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_mqtt)
 
-### 14. [Webduino Blockly](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_webduino)
-
-## 进阶，不来一下？
-
-### 1. [进入无线模式](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_wifi)
-
-### 2. [认识无线编程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/what_is_wireless)
-
-### 9. [MQTT通信应用](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_mqtt)
-
-## 应用，尝试一下？
-
-### 1. [爬取城市天气](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_drag-weather)
+### [联网爬取天气](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_drag-weather)
