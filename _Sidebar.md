@@ -51,8 +51,6 @@
 
 ### [WIFI 轻松连](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_wifi)
 
-### [一些网络服务](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/what_is_wireless)
-
 ### [使用 MQTT 通信](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_mqtt)
 
 ### [联网爬取天气](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_drag-weather)
