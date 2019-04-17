@@ -28,17 +28,17 @@ help(“modules”)
 - 2.请求返回Json数据样列
 ```python
 {
-"weatherinfo": 
-{
-"city": "荆州",
-"cityid": "101200801",
-"img1": "n7.gif",
-"img2": "d2.gif",
-"ptime": "18:00",
-"temp1": "16℃",
-"temp2": "23℃",
-"weather": "小雨转阴"
-}
+  "weatherinfo": 
+  {
+    "city": "荆州",
+    "cityid": "101200801",
+    "img1": "n7.gif",
+    "img2": "d2.gif",
+    "ptime": "18:00",
+    "temp1": "16℃",
+    "temp2": "23℃",
+    "weather": "小雨转阴"
+  }
 }
 ```
 
