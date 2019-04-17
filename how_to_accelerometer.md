@@ -58,8 +58,4 @@ while True:
 
 - ![balance_ball](how_to_accelerometer/balance_ball.gif)
 
-## 写在最后的话
-
-有了这个传感器，我们也可以做到许多需要基本姿态检测的功能，它是一个很有拓展性的功能模块，我个人相当推荐。
-
 - ![logo](./logo.jpg)
