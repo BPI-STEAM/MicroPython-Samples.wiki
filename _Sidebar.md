@@ -3,23 +3,23 @@
 
 ## 必看基础知识点
 
-### [认识 BPI:bit](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_Introduction)
+### [认识 BPI:bit 基本参数](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_Introduction)
 
-### [如何获取工具？](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/get_developmentkit)
+### [认识 Github 项目](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/get_developmentkit)
 
 ### [如何安装驱动？](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_connect)
 
 ### [如何烧写固件？](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_esp_pyflasher)
 
-### [输出 hello world](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/helloworld)
+### [输出 Hello World](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/helloworld)
 
-### [点亮 各种 LED](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/light_many_leds)
+### [轻松 点亮 LED](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/light_many_leds)
 
 ## 工具的详细说明
 
-### [插件 Mpfshell 帮助文档](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/mpfshell)
+### [Mpfshell 帮助文档](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/mpfshell)
 
-### [使用 Pycharm 来编程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/pycharm)
+### [使用 Pycharm 编程](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/pycharm)
 
 ## 一些有趣的示例
 
