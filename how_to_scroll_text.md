@@ -4,7 +4,7 @@
 
 ## 面板滚动文字
 
-这玩意相当于最初的 helloword 有了质的变化！
+这玩意相当于最初的 Hello World 有了质的变化！
 
 ### 我们需要怎么做？
 
@@ -13,7 +13,7 @@
 - bpibit 板子 最新固件 firmware.bin
 - Windows-Mpfshell.exe
 
-用 Micro python 是超级简单的。
+用 MicroPython 是超级简单的。
 
 ```python
 from microbit import *
@@ -33,8 +33,8 @@ display.scroll("Hello, World!")
 
 #### display.scroll("Hello, World!")
 
-- 这个也不难理解，就是告诉microPython 使用display命令去滚动string的“helloworld”字符号，这个display是在microbit中的一个模块，代表设备物理上的显示，显示的内容在引号之中。
-- 现在直接copy这些代码到你的编辑器并且烧录到你的设备中，你可以改变字符信息么？试一试吧！
+- 这个也不难理解，就是告诉 MicroPython 使用 display 命令去滚动 string 的 “helloworld” 字符号，这个 display 是在 microbit 中的一个模块，代表设备物理上的显示，显示的内容在引号之中。
+- 现在直接 copy 这些代码到你的编辑器并且烧录到你的设备中，你可以改变字符信息么？试一试吧！
 
 #### 实测效果
 
@@ -46,6 +46,7 @@ display.scroll("Hello, World!")
  [点击查看WS2812B更详细的信息](https://github.com/BPI-STEAM/BPI-BIT/blob/master/doc/WS2812B.pdf)
 
 ![ws2812](how_to_scroll_text/ws2812.png)
+
 这种RGB灯通过编程理论上可以显示255 *255 *255种颜色，也就是1600万种颜色，是不是有点难以置信呢，那就让我们来开始我们的色彩show吧。
 
 - 想要改变字体的颜色是很简单的，在我们的固件中预置了8种颜色
