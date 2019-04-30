@@ -7,9 +7,9 @@
 
 ### [认识 Github 仓库](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/get_developmentkit)
 
-### [安装电脑驱动](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_connect)
+### [安装 Windows 驱动](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_connect)
 
-### [烧入板子固件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_esp_pyflasher)
+### [烧入 MicroPython 固件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_esp_pyflasher)
 
 ### [输出 Hello World](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/helloworld)
 
