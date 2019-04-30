@@ -3,13 +3,13 @@
 
 ## 必看基础知识点
 
-### [认识 BPI:bit 基本参数](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_Introduction)
+### [认识 bpi:bit 硬件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_Introduction)
 
-### [认识 Github 项目](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/get_developmentkit)
+### [认识 Github 仓库](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/get_developmentkit)
 
-### [如何安装驱动？](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_connect)
+### [安装电脑驱动](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/board_connect)
 
-### [如何烧写固件？](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_esp_pyflasher)
+### [烧入板子固件](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/how_to_esp_pyflasher)
 
 ### [输出 Hello World](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/helloworld)
 
