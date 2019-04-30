@@ -12,7 +12,7 @@
 
 - 所需材料，Windows 请到此处 [Tools](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/releases/tag/Tools) 下载 **Windows-Mpfshell.exe** ， 由于软件版本可能会升级变动，所以需要手动选取所需版本下载。
 
-- 如果你的电脑已经有 Python 环境，直接输入 `pip install mpfshell-lite` 获取调试开发工具。
+- 如果你的电脑已经有 Python 环境，直接输入 `pip install mpfshell-lite` 获取调试开发工具，使用文档在此 [mpfshell](https://github.com/BPI-STEAM/BPI-BIT-MicroPython/wiki/mpfshell)。
 
 #### 1. 通过 repl 运行程序
 
